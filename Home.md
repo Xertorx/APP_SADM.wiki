@@ -1,7 +1,7 @@
 ## Sistema de Adopción de Mascotas SADM
 
  
-****Integrantes** |** Correo **|** Rol****
+Integrantes |Correo | Rol
 -- | -- | --
 Yeimy Villanueva Parra | yvillanuevap1@ucentral.edu.co | Desarrollador
 diego alejandro garcia Mera | dgarciam8@ucentral.edu.co | Desarrollador

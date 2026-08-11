@@ -9,6 +9,7 @@ Juan Manuel Loaiza Perez| jloaizap1@ucentral.edu.co | Desarrollador
 
 ***
 ## Descripción del proyecto
-APP móvil que permite a los adoptantes completar un proceso de retos para que el intermediario pueda dar un veredicto si es apto para adoptar una mascota
+SADM es una aplicación móvil diseñada para facilitar y evaluar el proceso de adopción de mascotas. La plataforma permite a los adoptantes completar una serie de retos y actividades orientadas a evaluar su compromiso, responsabilidad y preparación para asumir el cuidado de una mascota.
 
+A partir de los resultados obtenidos, el intermediario puede analizar el desempeño del adoptante y emitir un veredicto sobre su aptitud para llevar a cabo la adopción.
 

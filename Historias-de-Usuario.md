@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 HU | NOMBRE HU | DESCRIPCION HISTORIAS USUARIO
 -- | -- | --
 HU01 | Registro de nuevos usuarios | Como ciudadano interesado quiero registrarme en la plataforma con mis datos básicos y elegir si soy adoptante o dador, para tener una cuenta y acceder a las funciones de mi rol.
@@ -33,7 +31,3 @@ HU27 | Búsqueda de usuarios registrados | Como administrador quiero buscar y co
 HU28 | Inhabilitación y reactivación de cuentas | Como administrador quiero inhabilitar o reactivar cuentas de usuarios, para restringir el acceso de quienes incumplen las políticas.
 HU29 | Gestión de reportes de mal uso y alertas de bienestar | Como administrador quiero gestionar los reportes de mal uso y las alertas de bienestar, para proteger a los usuarios y a las mascotas.
 HU30 | Panel de estadísticas generales | Como administrador quiero consultar estadísticas generales de uso, para medir el desempeño de la plataforma y tomar decisiones.
-
-<!--EndFragment-->
-</body>
-</html>

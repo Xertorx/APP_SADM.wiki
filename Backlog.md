@@ -8,7 +8,7 @@
 | HU02 | Inicio de sesión | CRITICAL |Sprint #1 | Juan Loaiza |
 | HU03 | Recuperación de contraseña | MEDIUM | | |
 | HU04 | Consulta y edición de perfil | MEDIUM | | |
-| [HU05](HU05) | Publicación de mascota | CRITICAL |Sprint #1| Diego Garcia |
+| [HU05](HU05) | Publicación de mascota | 5 |Sprint #1| Diego Garcia |
 | HU06 | Edición de mascota publicada | MEDIUM | | |
 | HU07 | Eliminación de publicación de mascota | MEDIUM | | |
 | HU08 | Búsqueda de mascotas por nombre | HIGH | | |

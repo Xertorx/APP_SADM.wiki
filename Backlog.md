@@ -4,11 +4,11 @@
 
 | Código HU | Nombre de HU | PHU* | Sprint | Responsable |
 | :--------: | :----------- | :---: | :----: | :---------- |
-| HU01 | Registro de nuevos usuarios | CRITICAL | | Juan Loaiza |
-| HU02 | Inicio de sesión | CRITICAL | | Juan Loaiza |
+| HU01 | Registro de nuevos usuarios | CRITICAL | Sprint #1| Juan Loaiza |
+| HU02 | Inicio de sesión | CRITICAL |Sprint #1 | Juan Loaiza |
 | HU03 | Recuperación de contraseña | MEDIUM | | |
 | HU04 | Consulta y edición de perfil | MEDIUM | | |
-| HU05 | Publicación de mascota | CRITICAL | | Diego Garcia |
+| HU05 | Publicación de mascota | CRITICAL |Sprint #1| Diego Garcia |
 | HU06 | Edición de mascota publicada | MEDIUM | | |
 | HU07 | Eliminación de publicación de mascota | MEDIUM | | |
 | HU08 | Búsqueda de mascotas por nombre | HIGH | | |
@@ -16,7 +16,7 @@
 | HU10 | Búsqueda por geolocalización | MEDIUM | | |
 | HU11 | Detalle de mascota | CRITICAL | | |
 | HU12 | Configuración de etapas del proceso de selección | CRITICAL | | |
-| HU13 | Postulación a una mascota | CRITICAL | | Yeimy Villanueva |
+| HU13 | Postulación a una mascota | CRITICAL |Sprint #1 | Yeimy Villanueva |
 | HU14 | Formulario etapa 1 (preguntas del dador) | CRITICAL | | |
 | HU15 | Carga de documentos etapa 2 | CRITICAL | | |
 | HU16 | Chat de entrevista (etapa 3) | HIGH | | |

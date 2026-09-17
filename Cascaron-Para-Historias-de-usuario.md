@@ -1,6 +1,6 @@
 ## Cascaron de tabla para crear Historias de Usuario
 
-| **IdentificadorHUXXX** | | | | | | | | | | | | | | | |
+| IdentificadorHUXXX | | | | | | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | | | | | | | | | | | | | | | |
 | Descripción | | | | | | | | | | | | | | | |

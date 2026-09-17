@@ -6,14 +6,14 @@
 | :--------: | :----------- | :---: | :----: | :---------- |
 | HU01 | Registro de nuevos usuarios | 5 | Sprint #1| Juan Loaiza |
 | HU02 | Inicio de sesión | 5 |Sprint #1 | Juan Loaiza |
-| HU03 | Recuperación de contraseña | MEDIUM | | |
-| HU04 | Consulta y edición de perfil | MEDIUM | | |
+| HU03 | Recuperación de contraseña | 3 | | |
+| HU04 | Consulta y edición de perfil | 3 | | |
 | [HU05](HU05) | Publicación de mascota | 5 |Sprint #1| Diego Garcia |
-| HU06 | Edición de mascota publicada | MEDIUM | | |
-| HU07 | Eliminación de publicación de mascota | MEDIUM | | |
+| HU06 | Edición de mascota publicada | 3 | | |
+| HU07 | Eliminación de publicación de mascota | 3 | | |
 | HU08 | Búsqueda de mascotas por nombre | 4 | | |
 | HU09 | Filtros de búsqueda | 4 | | |
-| HU10 | Búsqueda por geolocalización | MEDIUM | | |
+| HU10 | Búsqueda por geolocalización | 3 | | |
 | HU11 | Detalle de mascota | 5 | | |
 | HU12 | Configuración de etapas del proceso de selección | 5 | | |
 | HU13 | Postulación a una mascota | 5 |Sprint #1 | Yeimy Villanueva |
@@ -30,9 +30,9 @@
 | HU24 | Alerta de bienestar en riesgo | 4 | | |
 | HU25 | Verificación de cuentas de dadores | 5 | | |
 | HU26 | Moderación de publicaciones de mascotas | 5 | | |
-| HU27 | Búsqueda de usuarios registrados | MEDIUM | | |
+| HU27 | Búsqueda de usuarios registrados | 3 | | |
 | HU28 | Inhabilitación y reactivación de cuentas | 4 | | |
 | HU29 | Gestión de reportes de mal uso y alertas de bienestar | 5 | | |
-| HU30 | Panel de estadísticas generales | MEDIUM | | |
+| HU30 | Panel de estadísticas generales | 3 | | |
 
 

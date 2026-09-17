@@ -9,7 +9,4 @@
 * [Backlog](Backlog)
 * [Backlog Sprint #1]
 
-### Diseño UML de la solución
 
-
-### Formatos

@@ -6,5 +6,5 @@
 | :--------: | :----------- | :---: | :----: | :---------- |
 | HU01 | Registro de nuevos usuarios | 5 |Sprint #1 | Juan Loaiza |
 | HU02 | Inicio de sesión | 5 |Sprint #1 | Juan Loaiza |
-| [HU05](H05) | Publicación de mascota | 5 |Sprint #1 | Diego Garcia |
-| HU13 | Postulación a una mascota | 5 |Sprint #1 | Yeimy Villanueva |
+| [HU05](Hu05) | Publicación de mascota | 5 |Sprint #1 | Diego Garcia |
+| [HU13](Hu13) | Postulación a una mascota | 5 |Sprint #1 | Yeimy Villanueva |

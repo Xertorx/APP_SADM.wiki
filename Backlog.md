@@ -4,7 +4,7 @@
 
 | Código HU | Nombre de HU | PHU* | Sprint | Responsable |
 | :--------: | :----------- | :---: | :----: | :---------- |
-| HU01 | Registro de nuevos usuarios | 5 | Sprint #1| Juan Loaiza |
+| [HU01](Hu01) | Registro de nuevos usuarios | 5 | Sprint #1| Juan Loaiza |
 | HU02 | Inicio de sesión | 5 |Sprint #1 | Juan Loaiza |
 | HU03 | Recuperación de contraseña | 3 | | |
 | HU04 | Consulta y edición de perfil | 3 | | |

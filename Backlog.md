@@ -5,7 +5,7 @@
 | Código HU | Nombre de HU | PHU* | Sprint #1 | Sprint #2 |Sprint #3 |Sprint #4 |Responsable |
 | :--------: | :----------- | :---: | :----: | :----: |:----: |:----: |:---------- |
 | [HU01](Hu01) | Registro de nuevos usuarios | 10 | X | Juan Loaiza |
-| [HU02](Hu02) | Inicio de sesión | 10 | X |  | | | Juan Loaiza |
+| [HU02](Hu02) | Inicio de sesión | 10 | X | | | | Juan Loaiza |
 | HU03 | Recuperación de contraseña | 6 | | | | | |
 | HU04 | Consulta y edición de perfil | 6 | |  | | ||
 | [HU05](HU05) | Publicación de mascota | 10 | X | | | | Diego Garcia |

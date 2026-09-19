@@ -5,7 +5,7 @@ HU | NOMBRE HU | DESCRIPCION HISTORIAS USUARIO
 [HU02](Hu02) | Inicio de sesión | Como usuario registrado quiero iniciar sesión con mi correo y contraseña, para entrar de forma segura a las funciones habilitadas para mi rol.
 HU03 | Recuperación de contraseña | Como usuario quiero recuperar mi contraseña cuando la olvide, para volver a entrar a mi cuenta sin depender del administrador.
 HU04 | Consulta y edición de perfil | Como usuario quiero consultar y modificar los datos de mi perfil, para mantener mi información actualizada y confiable ante los demás usuarios.
-HU05 | Publicación de mascota | Como dador quiero publicar una mascota con su información y sus fotos, para ponerla a disposición de los adoptantes y encontrarle un hogar.
+[HU05](Hu05) | Publicación de mascota | Como dador quiero publicar una mascota con su información y sus fotos, para ponerla a disposición de los adoptantes y encontrarle un hogar.
 HU06 | Edición de mascota publicada | Como dador quiero modificar la información de una mascota que ya publiqué, para corregir errores o actualizar datos que cambiaron.
 HU07 | Eliminación de publicación de mascota | Como dador quiero eliminar la publicación de una mascota, para retirarla del listado público cuando ya no está disponible.
 HU08 | Búsqueda de mascotas por nombre | Como adoptante quiero buscar mascotas escribiendo parte de su nombre, para encontrar rápidamente la que me interesa.
@@ -13,7 +13,7 @@ HU09 | Filtros de búsqueda | Como adoptante quiero filtrar las mascotas por esp
 HU10 | Búsqueda por geolocalización | Como adoptante quiero ver las mascotas ordenadas por cercanía a mi ubicación, para adoptar cerca y facilitar la entrevista y la visita.
 HU11 | Detalle de mascota | Como adoptante quiero consultar la ficha completa de una mascota con sus fotos y los datos del dador, para decidir si me postulo.
 HU12 | Configuración de etapas del proceso de selección | Como dador quiero configurar las preguntas, requisitos y puntajes de las cuatro etapas del proceso, para evaluar a los candidatos con mis propios criterios.
-HU13 | Postulación a una mascota | Como adoptante quiero postularme a una mascota disponible, para entrar formalmente al proceso de selección.
+[HU013](Hu013) | Postulación a una mascota | Como adoptante quiero postularme a una mascota disponible, para entrar formalmente al proceso de selección.
 HU14 | Formulario etapa 1 (preguntas del dador) | Como adoptante quiero responder el formulario de la etapa uno, para demostrar que cumplo el perfil y obtener el puntaje de esa etapa.
 HU15 | Carga de documentos etapa 2 | Como adoptante quiero cargar los documentos solicitados en la etapa dos, para acreditar mi identidad y residencia y seguir avanzando.
 HU16 | Chat de entrevista (etapa 3) | Como dador y adoptante quiero intercambiar mensajes en un chat integrado, para hacer la entrevista sin compartir datos de contacto personales.

@@ -1,8 +1,8 @@
 
 HU | NOMBRE HU | DESCRIPCION HISTORIAS USUARIO
 -- | -- | --
-HU01 | Registro de nuevos usuarios | Como ciudadano interesado quiero registrarme en la plataforma con mis datos básicos y elegir si soy adoptante o dador, para tener una cuenta y acceder a las funciones de mi rol.
-HU02 | Inicio de sesión | Como usuario registrado quiero iniciar sesión con mi correo y contraseña, para entrar de forma segura a las funciones habilitadas para mi rol.
+[HU01](Hu01) | Registro de nuevos usuarios | Como ciudadano interesado quiero registrarme en la plataforma con mis datos básicos y elegir si soy adoptante o dador, para tener una cuenta y acceder a las funciones de mi rol.
+[HU02](Hu02) | Inicio de sesión | Como usuario registrado quiero iniciar sesión con mi correo y contraseña, para entrar de forma segura a las funciones habilitadas para mi rol.
 HU03 | Recuperación de contraseña | Como usuario quiero recuperar mi contraseña cuando la olvide, para volver a entrar a mi cuenta sin depender del administrador.
 HU04 | Consulta y edición de perfil | Como usuario quiero consultar y modificar los datos de mi perfil, para mantener mi información actualizada y confiable ante los demás usuarios.
 HU05 | Publicación de mascota | Como dador quiero publicar una mascota con su información y sus fotos, para ponerla a disposición de los adoptantes y encontrarle un hogar.

@@ -16,7 +16,7 @@
 | HU10 | Búsqueda por geolocalización | 3 | | |
 | HU11 | Detalle de mascota | 5 | | |
 | HU12 | Configuración de etapas del proceso de selección | 5 | | |
-| HU13 | Postulación a una mascota | 5 |Sprint #1 | Yeimy Villanueva |
+| [HU013](Hu013) | Postulación a una mascota | 5 |Sprint #1 | Yeimy Villanueva |
 | HU14 | Formulario etapa 1 (preguntas del dador) | 5 | | |
 | HU15 | Carga de documentos etapa 2 | 5 | | |
 | HU16 | Chat de entrevista (etapa 3) | 4 | | |

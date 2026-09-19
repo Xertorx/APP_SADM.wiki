@@ -2,13 +2,13 @@
 ## Producto Backlog Priorizado
 ***
 
-| Código HU | Nombre de HU | PHU* | Sprint | Responsable |
+| Código HU | Nombre de HU | PHU* | Sprint #1 | Responsable |
 | :--------: | :----------- | :---: | :----: | :---------- |
-| [HU01](Hu01) | Registro de nuevos usuarios | 5 | Sprint #1| Juan Loaiza |
-| [HU02](Hu02) | Inicio de sesión | 5 |Sprint #1 | Juan Loaiza |
+| [HU01](Hu01) | Registro de nuevos usuarios | 5 | X | Juan Loaiza |
+| [HU02](Hu02) | Inicio de sesión | 5 | X | Juan Loaiza |
 | HU03 | Recuperación de contraseña | 3 | | |
 | HU04 | Consulta y edición de perfil | 3 | | |
-| [HU05](HU05) | Publicación de mascota | 5 |Sprint #1| Diego Garcia |
+| [HU05](HU05) | Publicación de mascota | 5 | X | Diego Garcia |
 | HU06 | Edición de mascota publicada | 3 | | |
 | HU07 | Eliminación de publicación de mascota | 3 | | |
 | HU08 | Búsqueda de mascotas por nombre | 4 | | |
@@ -16,7 +16,7 @@
 | HU10 | Búsqueda por geolocalización | 3 | | |
 | HU11 | Detalle de mascota | 5 | | |
 | HU12 | Configuración de etapas del proceso de selección | 5 | | |
-| [HU013](Hu013) | Postulación a una mascota | 5 |Sprint #1 | Yeimy Villanueva |
+| [HU013](Hu013) | Postulación a una mascota | 5 | X | Yeimy Villanueva |
 | HU14 | Formulario etapa 1 (preguntas del dador) | 5 | | |
 | HU15 | Carga de documentos etapa 2 | 5 | | |
 | HU16 | Chat de entrevista (etapa 3) | 4 | | |

@@ -13,7 +13,7 @@ HU | NOMBRE HU | DESCRIPCION HISTORIAS USUARIO
 [HU10](Hu10) | Búsqueda por geolocalización | Como adoptante quiero ver las mascotas ordenadas por cercanía a mi ubicación, para adoptar cerca y facilitar la entrevista y la visita.
 [HU11](Hu11) | Detalle de mascota | Como adoptante quiero consultar la ficha completa de una mascota con sus fotos y los datos del dador, para decidir si me postulo.
 [HU12](Hu12) | Configuración de etapas del proceso de selección | Como dador quiero configurar las preguntas, requisitos y puntajes de las cuatro etapas del proceso, para evaluar a los candidatos con mis propios criterios.
-[HU013](Hu013) | Postulación a una mascota | Como adoptante quiero postularme a una mascota disponible, para entrar formalmente al proceso de selección.
+[HU13](Hu13) | Postulación a una mascota | Como adoptante quiero postularme a una mascota disponible, para entrar formalmente al proceso de selección.
 [HU14](Hu14) | Formulario etapa 1 (preguntas del dador) | Como adoptante quiero responder el formulario de la etapa uno, para demostrar que cumplo el perfil y obtener el puntaje de esa etapa.
 [HU15](Hu15) | Carga de documentos etapa 2 | Como adoptante quiero cargar los documentos solicitados en la etapa dos, para acreditar mi identidad y residencia y seguir avanzando.
 [HU16](Hu16) | Chat de entrevista (etapa 3) | Como dador y adoptante quiero intercambiar mensajes en un chat integrado, para hacer la entrevista sin compartir datos de contacto personales.

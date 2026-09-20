@@ -1,7 +1,3 @@
-## Backlog Sprint #1
-***
-
-
 | Código HU | Nombre de HU | PHU* | Responsable |
 | :--------: | :----------- | :---: | :---------- |
 | [HU01](Hu01) | Registro de nuevos usuarios | 10 | Juan Loaiza |

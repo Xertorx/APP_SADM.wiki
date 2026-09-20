@@ -13,17 +13,17 @@
 | [HU07](Hu07) | Eliminación de publicación de mascota | 6 | |  | X | || Diego Garcia |
 | [HU08](Hu08) | Búsqueda de mascotas por nombre | 8 | | X | | || Yeimy Villanueva |
 | [HU09](Hu09) | Filtros de búsqueda | 8 | | X | | | | Diego Garcia |
-| [HU10](Hu10) | Búsqueda por geolocalización | 6 | | | | | ||
+| [HU10](Hu10) | Búsqueda por geolocalización | 6 | | | | X | | Yeimy Villanueva |
 | [HU11](Hu11) | Detalle de mascota | 10 | | X | | | | Diego Garcia |
 | [HU12](Hu12) | Configuración de etapas del proceso de selección | 10 | | X | | | | Juan Loaiza |
 | [HU13](Hu13) | Postulación a una mascota | 10 | X | | || | Yeimy Villanueva |
 | [HU14](Hu14) | Formulario etapa 1 (preguntas del dador) | 10 | | | X | | | Juan Loaiza |
 | [HU15](Hu15) | Carga de documentos etapa 2 | 10 | | | X | | | Juan Loaiza |
 | [HU16](Hu16) | Chat de entrevista (etapa 3) | 8 | | | X | | | Juan Loaiza |
-| [HU17](Hu17) | Coordinación y registro de visita domiciliaria | 8 | | | | | ||
-| [HU18](Hu18) | Aprobación o rechazo de avance de candidato | 10 | | | | | ||
-| [HU19](Hu19) | Ranking de candidatos | 10 | | | | | ||
-| [HU20](Hu20) | Notificación al candidato ganador | 10 | | | | | ||
+| [HU17](Hu17) | Coordinación y registro de visita domiciliaria | 8 | | | | X | | Juan Loaiza |
+| [HU18](Hu18) | Aprobación o rechazo de avance de candidato | 10 | | | | | X | Juan Loaiza |
+| [HU19](Hu19) | Ranking de candidatos | 10 | | | | X | | Diego Garcia |
+| [HU20](Hu20) | Notificación al candidato ganador | 10 | | | | X | | Diego Garcia |
 | [HU21](Hu21) | Estado de postulaciones del adoptante | 8 | | | X | | | Yeimy Villanueva |
 | [HU22](Hu22) | Reportes de seguimiento post-adopción | 8 | | | | | ||
 | [HU23](Hu23) | Consulta de reportes de seguimiento (dador) | 8 | | | | | ||
@@ -31,7 +31,7 @@
 | [HU25](Hu25) | Verificación de cuentas de dadores | 10 | | X | | | | Juan Loaiza |
 | [HU26](Hu26) | Moderación de publicaciones de mascotas | 10 | | X | | | | Diego Garcia |
 | [HU27](Hu27) | Búsqueda de usuarios registrados | 6 | | | X | | | Yeimy Villanueva |
-| [HU28](Hu28) | Inhabilitación y reactivación de cuentas | 6 | | | | | ||
+| [HU28](Hu28) | Inhabilitación y reactivación de cuentas | 6 | | | | | X | Yeimy Villanueva |
 | [HU29](Hu29) | Gestión de reportes de mal uso y alertas de bienestar | 10 | | | | | ||
 | [HU30](Hu30) | Panel de estadísticas generales | 6 | | | | | ||
 

@@ -21,7 +21,7 @@
 | [HU15](Hu15) | Carga de documentos etapa 2 | 10 | | | X | | | Juan Loaiza |
 | [HU16](Hu16) | Chat de entrevista (etapa 3) | 8 | | | X | | | Juan Loaiza |
 | [HU17](Hu17) | Coordinación y registro de visita domiciliaria | 8 | | | | X | | Juan Loaiza |
-| [HU18](Hu18) | Aprobación o rechazo de avance de candidato | 10 | | | | | X | Juan Loaiza |
+| [HU18](Hu18) | Aprobación o rechazo de avance de candidato | 10 | | | | X |  | Juan Loaiza |
 | [HU19](Hu19) | Ranking de candidatos | 10 | | | | X | | Diego Garcia |
 | [HU20](Hu20) | Notificación al candidato ganador | 10 | | | | X | | Diego Garcia |
 | [HU21](Hu21) | Estado de postulaciones del adoptante | 8 | | | X | | | Yeimy Villanueva |
@@ -31,7 +31,7 @@
 | [HU25](Hu25) | Verificación de cuentas de dadores | 10 | | X | | | | Juan Loaiza |
 | [HU26](Hu26) | Moderación de publicaciones de mascotas | 10 | | X | | | | Diego Garcia |
 | [HU27](Hu27) | Búsqueda de usuarios registrados | 6 | | | X | | | Yeimy Villanueva |
-| [HU28](Hu28) | Inhabilitación y reactivación de cuentas | 6 | | | | | X | Yeimy Villanueva |
+| [HU28](Hu28) | Inhabilitación y reactivación de cuentas | 6 | | | | X |  | Yeimy Villanueva |
 | [HU29](Hu29) | Gestión de reportes de mal uso y alertas de bienestar | 10 | | | | | ||
 | [HU30](Hu30) | Panel de estadísticas generales | 6 | | | | | ||
 

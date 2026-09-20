@@ -15,10 +15,6 @@
 ### Desarrollo
 
 * [Backlog Sprint #1](Backlog-Sprint-%231)
-* [Backlog Sprint #2](Backlog-Sprint-2)
-* [Backlog Sprint #3](Backlog-Sprint-3)
-* [Backlog Sprint #4](Backlog-Sprint-4)
-* [Backlog Sprint #5](Backlog-Sprint-5)
 
 ---
 

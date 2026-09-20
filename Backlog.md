@@ -25,14 +25,14 @@
 | [HU19](Hu19) | Ranking de candidatos | 10 | | | | X | | Diego Garcia |
 | [HU20](Hu20) | Notificación al candidato ganador | 10 | | | | X | | Diego Garcia |
 | [HU21](Hu21) | Estado de postulaciones del adoptante | 8 | | | X | | | Yeimy Villanueva |
-| [HU22](Hu22) | Reportes de seguimiento post-adopción | 8 | | | | | ||
-| [HU23](Hu23) | Consulta de reportes de seguimiento (dador) | 8 | | | | | ||
-| [HU24](Hu24) | Alerta de bienestar en riesgo | 8 | | | | | ||
+| [HU22](Hu22) | Reportes de seguimiento post-adopción | 8 | | | | | X | Juan Loaiza |
+| [HU23](Hu23) | Consulta de reportes de seguimiento (dador) | 8 | | | | | X | Diego Garcia |
+| [HU24](Hu24) | Alerta de bienestar en riesgo | 8 | | | | | X | Yeimy Villanueva |
 | [HU25](Hu25) | Verificación de cuentas de dadores | 10 | | X | | | | Juan Loaiza |
 | [HU26](Hu26) | Moderación de publicaciones de mascotas | 10 | | X | | | | Diego Garcia |
 | [HU27](Hu27) | Búsqueda de usuarios registrados | 6 | | | X | | | Yeimy Villanueva |
 | [HU28](Hu28) | Inhabilitación y reactivación de cuentas | 6 | | | | X |  | Yeimy Villanueva |
-| [HU29](Hu29) | Gestión de reportes de mal uso y alertas de bienestar | 10 | | | | | ||
-| [HU30](Hu30) | Panel de estadísticas generales | 6 | | | | | ||
+| [HU29](Hu29) | Gestión de reportes de mal uso y alertas de bienestar | 10 | | | | | X | Juan Loaiza |
+| [HU30](Hu30) | Panel de estadísticas generales | 6 | | | | | X | Diego Garcia |
 
 

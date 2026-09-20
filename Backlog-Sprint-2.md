@@ -1,7 +1,3 @@
-# Backlog Sprint #2
-
----
-
 | Código HU | Nombre de HU | PHU* | Responsable |
 |-----------|--------------|------|-------------|
 | [HU06](Hu06) | Edición de mascota publicada | 6 | Yeimy Villanueva |

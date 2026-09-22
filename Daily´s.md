@@ -4,7 +4,7 @@
 ### Daily 1. Fecha: 21/09/2026 - Hora: 21:00 p.m.
 #### Invitados : 
 
-#### Asistentes - (Developers) Juan Loaiza, Diego Garcia, Yeimy Villanueva
+#### Asistentes - (Developers) _Juan Loaiza, Diego Garcia, Yeimy Villanueva_
 
 |HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?
 |-- | -- | -- | -- | --|

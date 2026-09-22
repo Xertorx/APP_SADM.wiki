@@ -5,9 +5,9 @@
 | Código HU | Nombre de HU | PHU* | Sprint #1 | Sprint #2 |Sprint #3 |Sprint #4 |Sprint #5 |Responsable |
 | :--------: | :----------- | :---: | :----: | :----: |:----: |:----: |:----: |:---------- |
 | [HU01](Hu01) | Registro de nuevos usuarios | 10 | X | | | | |Juan Loaiza |
-| [HU02](Hu02) | Inicio de sesión | 10 | X | | | | |Juan Loaiza |
-| [HU03](Hu03) | Recuperación de contraseña | 6 | X | | | | | Juan Loaiza |
-| [HU04](Hu04) | Consulta y edición de perfil | 6 | X |  | | || Diego Garcia |
+| [HU02](Hu02) | Inicio de sesión | 10 |  | X | | | |Juan Loaiza |
+| [HU03](Hu03) | Recuperación de contraseña | 6 |  | X | | | | Juan Loaiza |
+| [HU04](Hu04) | Consulta y edición de perfil | 6 |  | X | | || Diego Garcia |
 | [HU05](HU05) | Publicación de mascota | 10 | X | | | || Diego Garcia |
 | [HU06](Hu06) | Edición de mascota publicada | 6 | | X | | || Yeimy Villanueva |
 | [HU07](Hu07) | Eliminación de publicación de mascota | 6 | |  | X | || Diego Garcia |

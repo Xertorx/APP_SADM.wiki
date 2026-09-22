@@ -1,7 +1,10 @@
 # Daily's Sprint 1
 
 ***
+### Daily 1. Fecha: 21/09/2026 - Hora: 21:00 p.m.
+#### Invitados : 
 
+#### Asistentes - (Developers) Juan Loaiza, Diego Garcia, Yeimy Villanueva
 
 |HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?
 |-- | -- | -- | -- | --|

@@ -14,7 +14,10 @@
 
 ### Desarrollo
 
-* [Backlog Sprint #1](Backlog-Sprint-%231)
+* [Sprint #1]()
+    * [Backlog](Backlog-Sprint-%231)
+    * [daily´s] ()
+
 <!--* [Backlog Sprint #2](Backlog-Sprint-2)
 #* [Backlog Sprint #3](Backlog-Sprint-3)
 #* [Backlog Sprint #4](Backlog-Sprint-4)
@@ -22,6 +25,14 @@
 
 
 ---
+
+* **Frutas y Verduras**
+    * Manzanas rojas
+    * Espinacas frescas
+    * Plátanos maduros
+
+
+
 
 ### Documentación
 * [Excel mascotas](https://docs.google.com/spreadsheets/d/1BvGc6ffbH3Mkk3fJXysG2ZREjoxVn5R8/edit?gid=121840350#gid=121840350)

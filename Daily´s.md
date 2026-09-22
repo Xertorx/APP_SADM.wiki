@@ -10,7 +10,7 @@
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  | Creacion de HU en la Wiki, ajuste de framework en maquina para trabajar HU| Error al momento de crear proyecto Quarkus por dependecia de Mockito no compatible con JDK | Investigar y solucionar el error.|
 |[HU05](Hu05)| Diego Garcia | Creacion de HU en la Wiki, ajuste de framework en maquina para trabajar HU | Ninguno. | Implementacion de Quarkus en maquina y creacion de Rama con nombre feature/HU05|
-|[HU13](Hu13) | Yeimy Villanueva | Creacion de HU en la Wiki, ajuste de framework en maquina para trabajar HU | Problemas con el equipo para descargar Quarkus | Investigar y solucionar el error|
+|[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
 
 
 ***

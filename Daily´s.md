@@ -13,8 +13,7 @@
 |[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
 
 
-***
-# Daily's Sprint 1
+
 
 ***
 ### Daily 2. Fecha: 23/09/2026 - Hora: 21:00 p.m.

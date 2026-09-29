@@ -10,7 +10,7 @@
 |HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  |Se ajusta mensajes de error de repuesta de Endpoint para diferentes errores, se completa el front con Flutter y se consume el endpoint que expone quarkus| Ninguno | Planear la HU para siguiente Sprint|
-|[HU05](Hu05)| Diego Garcia | Se conectó el formulario de Flutter al endpoint POST /mascotas de Quarkus. Al enviar el formulario, los 9 campos del criterio 1 (nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación) viajan al backend en formato JSON y se guardan en la base de datos PostgreSQL. | Ninguno. | Se conectó el formulario de Flutter al endpoint POST /mascotas de Quarkus. Al enviar el formulario, los 9 campos del criterio 1 (nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación) viajan al backend en formato JSON y se guardan en la base de datos PostgreSQL.|
+|[HU05](Hu05)| Diego Garcia | Se conectó el formulario de Flutter al endpoint POST /mascotas de Quarkus. Al enviar el formulario, los 9 campos del criterio 1 (nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación) viajan al backend en formato JSON y se guardan en la base de datos PostgreSQL. | Ninguno. | Agregar mensajes de error en el formulario cuando algún campo obligatorio quede vacío.|
 |[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
 
 

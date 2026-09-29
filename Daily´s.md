@@ -11,7 +11,7 @@
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  |Se ajusta mensajes de error de repuesta de Endpoint para diferentes errores, se completa el front con Flutter y se consume el endpoint que expone quarkus| Ninguno | Planear la HU para siguiente Sprint|
 |[HU05](Hu05)| Diego Garcia | Se conectó el formulario de Flutter al endpoint POST /mascotas de Quarkus. Al enviar el formulario, los 9 campos del criterio 1 (nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación) viajan al backend en formato JSON y se guardan en la base de datos PostgreSQL. | Ninguno. | Agregar mensajes de error en el formulario cuando algún campo obligatorio quede vacío.|
-|[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
+|[HU13](Hu13) | Yeimy Villanueva |Se continua con desarrollo del back y se inicia el desarrollo el flutter | Ninguna | Entregar el endpoint y el front consumiendo el endpoint|
 
 
 ***
@@ -26,7 +26,7 @@
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  | Se aplican reglas de negocio para evitar ingreso de datos erróneos al endpoint, se realia conexion con la BD Postgres en Supabase, mediante variables .env | Ninguno | Exponer correctamente el endpoint para ser consumido por el front.|
 |[HU05](Hu05)| Diego Garcia | Se construyó el formulario de publicación de mascota en Flutter con los 9 campos que exige el criterio 1: nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación. Todos quedaron marcados como obligatorios. | Ninguno. |Conectar el formulario al endpoint POST /mascotas de Quarkus para guardar los datos en la base.|
-|[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
+|[HU13](Hu13) | Yeimy Villanueva | Se continua con el desarrollo de HU, se tienen problemas con conexion a BD que se esta corrigiendo en equipo| Problemas con conexión a BD para  | Completar HU de desarrollo para exponer endpoint|
 
 
 ***
@@ -44,7 +44,7 @@
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  | Desarrollo HU01, se desarrolla Endpoint de creación en Quarkus| Ninguno | Realizar el front de la aplicacion|
 |[HU05](Hu05)| Diego Garcia | Creacion de HU en la Wiki, ajuste de framework en maquina para trabajar HU | Ninguno. | Implementacion de Quarkus en maquina y creacion de Rama con nombre feature/HU05|
-|[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
+|[HU13](Hu13) | Yeimy Villanueva |Se configura maquina local para realizar desarrollo de actividades en Quarkus y flutter, se inicia con el desarrollo de la HU | Ninguna  | Completar HU de desarrollo para exponer endpoint|
 
 
 ***

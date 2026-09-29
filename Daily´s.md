@@ -25,7 +25,7 @@
 |HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  | Se aplican reglas de negocio para evitar ingreso de datos erróneos al endpoint, se realia conexion con la BD Postgres en Supabase, mediante variables .env | Ninguno | Exponer correctamente el endpoint para ser consumido por el front.|
-|[HU05](Hu05)| Diego Garcia |  | Ninguno. | Implementacion de Quarkus en maquina y creacion de Rama con nombre feature/HU05|
+|[HU05](Hu05)| Diego Garcia | Se construyó el formulario de publicación de mascota en Flutter con los 9 campos que exige el criterio 1: nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación. Todos quedaron marcados como obligatorios. | Ninguno. |Conectar el formulario al endpoint POST /mascotas de Quarkus para guardar los datos en la base.|
 |[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
 
 

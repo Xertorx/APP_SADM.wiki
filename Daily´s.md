@@ -1,5 +1,19 @@
 # Daily's Sprint 1
 
+***
+### Daily 5. Fecha: 30/09/2026 - Hora: 20:00 p.m.
+#### Invitados : 
+
+#### Asistentes - (Developers) _Juan Loaiza, Diego Garcia, Yeimy Villanueva_
+
+|HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?
+|-- | -- | -- | -- | --|
+|[HU01](Hu01) | Juan Loaiza  |  |  |  |
+|[HU05](Hu05)| Diego Garcia | Se conectó el formulario de Flutter al endpoint POST /mascotas de Quarkus. Al enviar el formulario, los 9 campos del criterio 1 (nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación) viajan al backend en formato JSON y se guardan en la base de datos PostgreSQL. | Ninguno. | Agregar mensajes de error en el formulario cuando algún campo obligatorio quede vacío.|
+|[HU13](Hu13) | Yeimy Villanueva |  |   |  |
+
+
+***
 
 ***
 ### Daily 4. Fecha: 28/09/2026 - Hora: 20:00 p.m.

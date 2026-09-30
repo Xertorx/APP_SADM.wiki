@@ -9,7 +9,7 @@
 |HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer?
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  |  |  |  |
-|[HU05](Hu05)| Diego Garcia | SSe agregaron mensajes de error en el formulario cuando algún campo obligatorio queda vacío. La validación se hace del lado de Flutter antes de enviar al backend. | Ninguno. | Implementar el criterio 2: carga de fotos en el formulario (mínimo 1, máximo 6, formato JPG o PNG, tamaño máximo 5 MB).|
+|[HU05](Hu05)| Diego Garcia | Se agregaron mensajes de error en el formulario cuando algún campo obligatorio queda vacío. La validación se hace del lado de Flutter antes de enviar al backend. | Ninguno. | Implementar el criterio 2: carga de fotos en el formulario (mínimo 1, máximo 6, formato JPG o PNG, tamaño máximo 5 MB).|
 |[HU13](Hu13) | Yeimy Villanueva |  |   |  |
 
 

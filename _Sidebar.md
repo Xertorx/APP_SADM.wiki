@@ -26,7 +26,7 @@
 
 ---
 
-* **Frutas y Verduras**
+* **Frutas y Verdurass**
     * Manzanas rojas
     * Espinacas frescas
     * Plátanos maduros

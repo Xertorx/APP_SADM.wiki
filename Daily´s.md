@@ -10,7 +10,7 @@
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  |  |  |  |
 |[HU05](Hu05)| Diego Garcia | Se agregaron mensajes de error en el formulario cuando algún campo obligatorio queda vacío. La validación se hace del lado de Flutter antes de enviar al backend. | Ninguno. | Implementar el criterio 2: carga de fotos en el formulario (mínimo 1, máximo 6, formato JPG o PNG, tamaño máximo 5 MB).|
-|[HU13](Hu13) | Yeimy Villanueva |  |   |  |
+|[HU13](Hu13) | Yeimy Villanueva | Finalizar e integrar el endpoint de postulación (validaciones de mascota "Disponible", control de duplicados y asignación de estado "Etapa 1 en curso" con puntaje 0) y conectar el modal de confirmación en Flutter con el consumo del servicio. |Ninguno. |Endpoint listo y vista de detalle/modal en Flutter consumiendo el servicio con mensajes de éxito/error  |
 
 
 ***
@@ -74,7 +74,7 @@
 |-- | -- | -- | -- | --|
 |[HU01](Hu01) | Juan Loaiza  | Creacion de HU en la Wiki, ajuste de framework en maquina para trabajar HU| Error al momento de crear proyecto Quarkus por dependecia de Mockito no compatible con JDK | Investigar y solucionar el error.|
 |[HU05](Hu05)| Diego Garcia | Creacion de HU en la Wiki, ajuste de framework en maquina para trabajar HU | Ninguno. | Implementacion de Quarkus en maquina y creacion de Rama con nombre feature/HU05|
-|[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily |  | |
+|[HU13](Hu13) | Yeimy Villanueva |No Asiste a Daily por incapacidad |  | |
 
 
 

@@ -2,12 +2,12 @@
 ## Información General
 |Campo | Detalle
 |-- | --|
-|Fecha | 4 de Octubre|
-|Hora | 3:30 PM|
+|Fecha | 2 de Octubre|
+|Hora | 1:30 PM|
 |Participantes | Developers: Juan Loaiza, Diego Garcia, Yeimy Villanueva|
 
 ## Objetivo del Sprint
-### El objetivo fue implementar la configuración inicial del proyecto y el flujo completo de registro básico de libros, permitiendo la creación de nuevos libros con campos obligatorios y opcionales, así como la visualización de sus detalles completos.
+### El objetivo fue implementar la configuración inicial del proyecto y el flujo completo de registro básico de adoptantes, permitiendo la creación de nuevos adoptantes con campos obligatorios y opcionales
 
 
 ## Historias de Usuario Entregadas

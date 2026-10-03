@@ -10,7 +10,11 @@
 
 ## Objetivo del Sprint
 
-### El objetivo del Sprint fue desarrollar e integrar las funcionalidades principales de las HU01, HU05 y HU13, trabajando en el backend con Quarkus, el frontend con Flutter y la conexión con PostgreSQL. Se buscó implementar los endpoints correspondientes, aplicar validaciones y reglas de negocio, conectar el frontend con los servicios del backend y permitir el almacenamiento y consulta de la información.
+ El objetivo del Sprint fue iniciar el desarrollo funcional de PetMatch mediante la implementación de historias de usuario relacionadas con la publicación de mascotas y el proceso inicial de postulación para adopción.
+
+Durante el Sprint se trabajó principalmente en los requerimientos funcionales **RQ-05** y **RQ-13**, desarrollando la comunicación entre el frontend realizado en Flutter, el backend desarrollado con Quarkus y la base de datos PostgreSQL.
+
+También se realizaron configuraciones iniciales del entorno de desarrollo, implementación de endpoints, validaciones, reglas de negocio y pruebas de integración entre los diferentes componentes del sistema.
 
 ## Historias de Usuario Entregadas
 
@@ -20,51 +24,124 @@
 | [HU05](Hu05) | Publicar mascota para adopción | Completada | Diego Garcia |
 | [HU13](Hu13) | Postularse para adoptar una mascota | Completada | Yeimy Villanueva |
 
-## Requerimientos Funcionales Implementados
+## Requerimientos Funcionales Relacionados
 
-* **HU01:** Creación del endpoint para registrar mascotas, aplicación de reglas de negocio y validaciones para evitar el ingreso de datos incorrectos.
-* **HU01:** Conexión del backend desarrollado en Quarkus con PostgreSQL y exposición del endpoint para ser consumido desde Flutter.
-* **HU05:** Formulario en Flutter para registrar una mascota con los campos requeridos: nombre, especie, raza, edad, tamaño, sexo, temperamento, historial de salud y ubicación.
-* **HU05:** Validación de campos obligatorios directamente desde el formulario antes de enviar la información al backend.
-* **HU13:** Implementación del endpoint para realizar la postulación a una mascota.
-* **HU13:** Validaciones de disponibilidad de la mascota, control de postulaciones duplicadas y asignación del estado inicial "Etapa 1 en curso" con puntaje 0.
-* **HU13:** Integración del modal de confirmación en Flutter con el endpoint y manejo de mensajes de éxito y error.
+Las historias desarrolladas durante el Sprint se encuentran relacionadas principalmente con los siguientes requerimientos funcionales:
+
+| Requerimiento | Descripción | Historia relacionada | Estado |
+|--|--|--|--|
+| RQ-05 | Permitir a los dadores publicar mascotas disponibles para adopción mediante un formulario con la información de la mascota y sus fotografías. | HU05 | En desarrollo / criterios implementados |
+| RQ-13 | Permitir a los adoptantes postularse a una mascota disponible, registrando la postulación y ubicando al candidato en la primera etapa del proceso de selección. | HU13 | Completado |
+
+> **Nota:** Los demás requerimientos funcionales de PetMatch hacen parte del alcance general del sistema y serán desarrollados progresivamente en los siguientes Sprints.
+
+## Funcionalidades Implementadas
+
+### HU01 - Registrar mascota
+
+* Desarrollo del endpoint para el registro de mascotas utilizando Quarkus.
+* Implementación de reglas de negocio para evitar el ingreso de datos incorrectos.
+* Implementación de validaciones en el backend.
+* Conexión del backend con PostgreSQL.
+* Configuración de variables de entorno para la conexión con la base de datos.
+* Exposición del endpoint para ser consumido desde Flutter.
+* Ajuste de mensajes de error para diferentes respuestas del endpoint.
+* Integración del endpoint con el frontend.
+
+### HU05 - Publicar mascota para adopción
+
+De acuerdo con el **RQ-05**, se desarrolló el formulario para que el dador pueda registrar una mascota disponible para adopción.
+
+Se implementaron los siguientes campos:
+
+* Nombre.
+* Especie.
+* Raza.
+* Edad.
+* Tamaño.
+* Sexo.
+* Temperamento.
+* Historial de salud.
+* Ubicación.
+
+Además:
+
+* Los campos fueron definidos como obligatorios.
+* Se implementaron validaciones del lado de Flutter.
+* Se agregaron mensajes de error cuando un campo obligatorio queda vacío.
+* Se conectó el formulario de Flutter con el endpoint `POST /mascotas` de Quarkus.
+* La información se envía al backend en formato JSON.
+* Los datos son almacenados en PostgreSQL.
+* Se inició la implementación del criterio relacionado con la carga de fotografías de la mascota.
+
+### HU13 - Postularse a una mascota
+
+De acuerdo con el **RQ-13**, se desarrolló el flujo inicial para que un adoptante pueda postularse a una mascota disponible.
+
+Se implementaron:
+
+* Endpoint para registrar la postulación.
+* Validación de disponibilidad de la mascota.
+* Control para evitar postulaciones duplicadas.
+* Registro del estado inicial de la postulación.
+* Asignación de la etapa inicial como **"Etapa 1 en curso"**.
+* Asignación de puntaje inicial de **0**.
+* Desarrollo de la vista de detalle en Flutter.
+* Implementación del modal de confirmación.
+* Consumo del endpoint desde Flutter.
+* Manejo de mensajes de éxito y error.
 
 ## Resumen de Avances Técnicos
 
 ### Backend
 
-* Configuración del proyecto utilizando **Quarkus**.
-* Creación de los endpoints correspondientes a las HU01, HU05 y HU13.
-* Implementación de reglas de negocio y validaciones.
+* Configuración y desarrollo del backend utilizando **Quarkus**.
+* Creación de endpoints REST para las historias desarrolladas.
+* Implementación de validaciones y reglas de negocio.
 * Conexión con la base de datos **PostgreSQL**.
-* Configuración de variables de entorno para la conexión con la base de datos.
-* Implementación de validaciones para evitar datos incorrectos.
-* Manejo de diferentes mensajes de error en las respuestas de los endpoints.
-* Implementación de las validaciones necesarias para controlar la disponibilidad y duplicidad de postulaciones.
+* Configuración de variables de entorno.
+* Implementación de mensajes de error para diferentes situaciones.
+* Validación de disponibilidad de mascotas.
+* Control de postulaciones duplicadas.
+* Manejo del estado inicial de las postulaciones.
 
 ### Frontend
 
-* Configuración del proyecto utilizando **Flutter**.
-* Desarrollo del formulario de publicación de mascotas.
-* Implementación de los nueve campos requeridos para el registro de mascotas.
-* Validación de campos obligatorios antes de enviar la información.
-* Conexión del frontend con los endpoints desarrollados en Quarkus.
-* Implementación de mensajes de error para informar al usuario cuando existen campos obligatorios sin diligenciar.
-* Integración del modal de confirmación para la postulación de mascotas.
-* Consumo de los servicios REST y manejo de respuestas exitosas y de error.
+* Desarrollo del frontend utilizando **Flutter**.
+* Creación del formulario para publicar mascotas.
+* Implementación de validaciones de campos obligatorios.
+* Implementación de mensajes de error.
+* Integración de formularios con los endpoints de Quarkus.
+* Desarrollo de la vista de detalle de mascota.
+* Implementación del modal de confirmación para realizar una postulación.
+* Manejo de respuestas exitosas y errores provenientes del backend.
 
-### Integración
+### Base de Datos
 
-* Integración entre **Flutter y Quarkus** mediante servicios REST.
-* Integración del backend con **PostgreSQL**.
-* Pruebas de comunicación entre frontend, backend y base de datos.
-* Realización de Pull Request para integrar los cambios desarrollados.
-* Apoyo entre los integrantes para solucionar problemas relacionados con configuración, conexión a la base de datos e integración de servicios.
+* Configuración de PostgreSQL.
+* Conexión del backend de Quarkus con la base de datos.
+* Almacenamiento de la información de las mascotas.
+* Configuración de variables de entorno para la conexión.
+* Solución de problemas de conexión presentados durante el desarrollo.
 
-## Demostración
+### Control de Versiones
 
-[Video de demostración](https://drive.google.com/file/d/1pOK4aGv6BHQkPhWmQHC7KhcbToj58IGX/view?usp=sharing)
+* Creación y utilización de ramas para el desarrollo de las historias.
+* Organización de los cambios mediante commits.
+* Realización de Pull Requests.
+* Revisión e integración de los cambios desarrollados.
+
+## Bloqueantes Presentados
+
+Durante el Sprint se presentaron algunos inconvenientes técnicos:
+
+* Problemas iniciales al crear el proyecto Quarkus debido a una incompatibilidad de la dependencia Mockito con el JDK.
+* Problemas de conexión con PostgreSQL durante el desarrollo de algunas historias.
+* Configuraciones iniciales del entorno local para trabajar con Quarkus y Flutter.
+* Ajustes necesarios en los mensajes de error de los endpoints.
+* Ajustes en las validaciones de los formularios y criterios de aceptación.
+
+Los bloqueantes fueron abordados mediante investigación y trabajo colaborativo entre los integrantes del equipo.
 
 ## Cumplimiento del Sprint
 
@@ -75,38 +152,47 @@
 | HU01 | Completada |
 | HU05 | Completada |
 | HU13 | Completada |
-| Porcentaje de cumplimiento | 100% |
+| Porcentaje de cumplimiento de historias | 100% |
+
+### Alcance funcional del Sprint
+
+| Elemento | Estado |
+|--|--|
+| RQ-05 - Publicación de mascotas | Implementado parcialmente según los criterios trabajados en el Sprint |
+| RQ-13 - Postulación a mascota | Implementado |
+| RQ-01 a RQ-04 | Pendientes para futuros Sprints |
+| RQ-06 a RQ-12 | Pendientes para futuros Sprints |
+| RQ-14 a RQ-30 | Pendientes para futuros Sprints |
 
 ## Principales Logros del Sprint
 
-* Se logró desarrollar y exponer los endpoints correspondientes a las historias trabajadas.
-* Se realizó la conexión entre **Quarkus, Flutter y PostgreSQL**.
-* Se implementaron validaciones tanto en el frontend como en el backend.
-* Se aplicaron reglas de negocio para controlar los datos registrados y las postulaciones.
-* Se solucionaron problemas de configuración y conexión con la base de datos mediante trabajo colaborativo.
-* Se realizaron pruebas de integración entre los diferentes componentes de la aplicación.
-* Se utilizaron ramas y Pull Requests para organizar la integración del código.
-* Se mantuvo comunicación constante entre los integrantes mediante reuniones virtuales y diferentes medios de comunicación.
+* Se configuró el entorno de desarrollo para trabajar con Quarkus y Flutter.
+* Se desarrollaron endpoints REST para las funcionalidades trabajadas.
+* Se logró conectar Flutter con los servicios de Quarkus.
+* Se estableció la conexión entre Quarkus y PostgreSQL.
+* Se implementaron validaciones tanto en frontend como en backend.
+* Se implementaron reglas de negocio para controlar el registro y las postulaciones.
+* Se desarrolló el formulario de publicación de mascotas.
+* Se desarrolló el flujo inicial de postulación a una mascota.
+* Se implementó el control de postulaciones duplicadas.
+* Se implementó el estado inicial de la postulación como "Etapa 1 en curso".
+* Se realizaron pruebas de integración entre frontend, backend y base de datos.
+* Se utilizaron ramas y Pull Requests para organizar el código.
+* Se trabajó colaborativamente para solucionar los bloqueantes técnicos encontrados durante el Sprint.
 
-## Bloqueantes Presentados
+## Demostración
 
-Durante el Sprint se presentaron algunos inconvenientes técnicos que fueron solucionados durante el desarrollo:
-
-* Problema inicial al crear el proyecto Quarkus debido a una incompatibilidad de la dependencia Mockito con la versión del JDK.
-* Problemas de conexión con la base de datos PostgreSQL durante el desarrollo de la HU13.
-* Ajustes necesarios en la configuración del entorno local para trabajar con Quarkus y Flutter.
-* Necesidad de realizar ajustes en los mensajes de error y validaciones de los endpoints y formularios.
-
-Estos bloqueantes fueron solucionados mediante investigación y colaboración entre los integrantes del equipo.
+[Video de demostración](https://drive.google.com/file/d/1pOK4aGv6BHQkPhWmQHC7KhcbToj58IGX/view?usp=sharing)
 
 ## Acciones para el Próximo Sprint
 
-* Planificar las próximas historias de usuario antes de iniciar el Sprint.
-* Revisar previamente los criterios de aceptación de cada HU.
-* Continuar con la integración entre Flutter y Quarkus desde las primeras etapas del desarrollo.
-* Realizar pruebas de integración de manera progresiva y no únicamente al finalizar cada HU.
-* Mantener una estrategia clara para el manejo de ramas, commits y Pull Requests.
-* Mejorar la comunicación sobre los cambios realizados en el código y las configuraciones utilizadas.
-* Establecer horarios definidos para los Daily's y procurar la participación de todos los integrantes.
-* Verificar previamente las versiones y dependencias del proyecto para evitar problemas de compatibilidad.
-* Continuar fortaleciendo las validaciones y el manejo de errores en frontend y backend.
+* Continuar con las funcionalidades pendientes relacionadas con la publicación de mascotas.
+* Completar la carga de fotografías de las mascotas, estableciendo los formatos y tamaños permitidos.
+* Continuar con las funcionalidades relacionadas con el proceso de selección de candidatos.
+* Revisar y desarrollar los criterios correspondientes a las siguientes etapas del proceso de adopción.
+* Continuar fortaleciendo las validaciones del frontend y backend.
+* Realizar pruebas de integración desde las primeras etapas del desarrollo.
+* Mantener una estrategia organizada de ramas, commits y Pull Requests.
+* Revisar previamente las dependencias y versiones utilizadas en el proyecto para evitar problemas de compatibilidad.
+* Mantener una comunicación constante entre los integrantes del equipo.
+* Establecer horarios definidos para los Daily's y registrar oportunamente los avances, bloqueantes y próximas actividades.

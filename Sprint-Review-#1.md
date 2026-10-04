@@ -182,7 +182,11 @@ Los bloqueantes fueron abordados mediante investigación y trabajo colaborativo 
 
 ## Demostración
 
-[Video de demostración](https://drive.google.com/file/d/1pOK4aGv6BHQkPhWmQHC7KhcbToj58IGX/view?usp=sharing)
+| Historia de Usuario| Desarrollador|Desmostracion| 
+|--|--|--| 
+| HU001 | Juan Manuel Loaiza Perez| https://github.com/user-attachments/assets/ea4c811b-b2c2-4351-8dff-242235075b86| 
+|  || 
+| | | 
 
 ## Acciones para el Próximo Sprint
 

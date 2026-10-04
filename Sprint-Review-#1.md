@@ -185,7 +185,10 @@ Los bloqueantes fueron abordados mediante investigación y trabajo colaborativo 
 | Historia de Usuario| Desarrollador|Desmostracion| 
 |--|--|--| 
 | HU001 | Juan Manuel Loaiza Perez| https://github.com/user-attachments/assets/ea4c811b-b2c2-4351-8dff-242235075b86| 
-| HU05 | Diego Garcia | https://drive.google.com/file/d/1Drb5ufSdp9whD7T2gtY8QCWIRlrNoLk8/view?usp=sharing |
+| HU05 | Diego Garcia | https://github.com/user-attachments/assets/37be07d3-a258-40ca-97de-a5bd06ff0c7b |
+
+
+
 
 ## Acciones para el Próximo Sprint
 

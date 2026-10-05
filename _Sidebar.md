@@ -20,6 +20,7 @@
     * [Retrospectiva](Retrospective-Sprint-1)
     * [Review](Sprint-Review-%231)
 
+---
 
 * [Backlog Sprint #2](Backlog-Sprint-2)
     * [Backlog](Backlog2)
@@ -28,6 +29,7 @@
     * [Review](Sprint-Review2))
 
 ---
+
 <!-- * [Backlog Sprint #2](Backlog-Sprint-2) -->
 
 ### Documentación

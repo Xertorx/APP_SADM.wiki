@@ -28,7 +28,7 @@
 | [HU24](Hu24) | Alerta de bienestar en riesgo | 8 | | | | |  | Yeimy Villanueva |
 | [HU25](Hu25) | Verificación de cuentas de dadores | 5 | |  | | | | Juan Loaiza |
 | [HU26](Hu26) | Moderación de publicaciones de mascotas | 5 | |  | | | | Diego Garcia |
-| [HU27](Hu27) | Búsqueda de usuarios registrados | 3 | | | X | | | Yeimy Villanueva |
+| [HU27](Hu27) | Búsqueda de usuarios registrados | 3 | | |  | | | Yeimy Villanueva |
 | [HU28](Hu28) | Inhabilitación y reactivación de cuentas | 3 | | | |  | | Yeimy Villanueva |
 | [HU29](Hu29) | Gestión de reportes de mal uso y alertas de bienestar | 5 | | | | |  | Juan Loaiza |
 | [HU30](Hu30) | Panel de estadísticas generales | 3 | | | | |  | Diego Garcia |

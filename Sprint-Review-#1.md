@@ -185,9 +185,9 @@ Los bloqueantes fueron abordados mediante investigación y trabajo colaborativo 
 | Historia de Usuario| Desarrollador|Desmostracion| 
 |--|--|--| 
 | HU001 | Juan Manuel Loaiza Perez| https://github.com/user-attachments/assets/ea4c811b-b2c2-4351-8dff-242235075b86| 
-| HU05 | Diego Garcia |github.com/user-attachments/assets/37be07d3-a258-40ca-97de-a5bd06ff0c7b|
-| HU13 | Yeimy Villanueva Parra| https://github.com/user-attachments/assets/d412861f-5625-41e9-916f-1eed4f48d5e4 |
 | HU05 | Diego Garcia | https://github.com/user-attachments/assets/37be07d3-a258-40ca-97de-a5bd06ff0c7b |
+| HU13 | Yeimy Villanueva Parra| https://github.com/user-attachments/assets/d412861f-5625-41e9-916f-1eed4f48d5e4 |
+
 
 
 

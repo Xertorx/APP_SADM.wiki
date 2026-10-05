@@ -1,6 +1,3 @@
-# Backlog Sprint 2
-
-**Fechas:** 21/09/2026 – 04/10/2026
 
 | Código HU | Nombre de HU | PHU* | Responsable |
 |:---:|---|:---:|---|

@@ -21,21 +21,14 @@
     * [Review](Sprint-Review-%231)
 
 
-<!--* [Backlog Sprint #2](Backlog-Sprint-2)
-#* [Backlog Sprint #3](Backlog-Sprint-3)
-#* [Backlog Sprint #4](Backlog-Sprint-4)
-#* [Backlog Sprint #5](Backlog-Sprint-5)-->
-
+* [Backlog Sprint #2](Backlog-Sprint-2)
+    * [Backlog](Backlog2)
+    * [daily´s](Daily2)
+    * [Retrospectiva](Retrospective2)
+    * [Review](Sprint-Review2))
 
 ---
-
-* **Frutas y Verdurass**
-    * Manzanas rojas
-    * Espinacas frescas
-    * Plátanos maduros
-
-
-
+<!-- * [Backlog Sprint #2](Backlog-Sprint-2) -->
 
 ### Documentación
 * [Excel mascotas](https://docs.google.com/spreadsheets/d/1BvGc6ffbH3Mkk3fJXysG2ZREjoxVn5R8/edit?gid=121840350#gid=121840350)

@@ -28,10 +28,10 @@
 | [[HU02]] | Juan Loaiza | Se conecta la pantalla de login de Flutter con el endpoint, con mensajes para credenciales inválidas y cuenta bloqueada. | Ninguno. | Ajustar la navegación a la pantalla de inicio después de iniciar sesión. |
 | [[HU03]] | Juan Loaiza | Se resuelve la configuración del correo y se crea el endpoint de cambio de contraseña validando el token. | Ninguno. | Construir las pantallas de recuperación de contraseña en Flutter. |
 | [[HU04]] | Diego García | Se construye la pantalla de perfil en Flutter que consume el endpoint de consulta y muestra los datos del usuario. | Ninguno. | Habilitar el modo edición en la pantalla con validaciones y mensajes de error. |
-| [[HU06]] | Yeimy Villanueva | Se construye la pantalla de edición de mascota en Flutter, cargando los datos actuales de la publicación. | Ninguno. | Conectar el guardado al endpoint de edición y mostrar mensajes de éxito/error. |-->
+| [[HU06]] | Yeimy Villanueva | Se construye la pantalla de edición de mascota en Flutter, cargando los datos actuales de la publicación. | Ninguno. | Conectar el guardado al endpoint de edición y mostrar mensajes de éxito/error. |
 
 ---
-
+-->
 ### Daily 3. Fecha: 12/10/2026 - Hora: 21:00 p.m.
 
 **Invitados :**

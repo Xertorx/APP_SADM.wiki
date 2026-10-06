@@ -2,7 +2,7 @@
 
 ---
 
-### Daily 5. Fecha: 19/10/2026 - Hora: 21:00 p.m.
+<!--### Daily 5. Fecha: 19/10/2026 - Hora: 21:00 p.m.
 
 **Invitados :**
 
@@ -31,7 +31,7 @@
 | [[HU06]] | Yeimy Villanueva | Se construye la pantalla de edición de mascota en Flutter, cargando los datos actuales de la publicación. | Ninguno. | Conectar el guardado al endpoint de edición y mostrar mensajes de éxito/error. |
 
 ---
-
+-->
 ### Daily 3. Fecha: 12/10/2026 - Hora: 21:00 p.m.
 
 **Invitados :**

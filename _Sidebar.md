@@ -28,9 +28,6 @@
    <!-- * [Retrospectiva](Retrospective2)
     * [Review](Sprint-Review2)
 -->
----
-
-<!-- * [Backlog Sprint #2](Backlog-Sprint-2) -->
 
 ---
 

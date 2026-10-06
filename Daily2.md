@@ -13,7 +13,7 @@
 | [[HU02]] | Juan Loaiza | Se finaliza la HU02: inicio de sesión funcionando de punta a punta y se crea el PR hacia develop. | Ninguno. | Apoyar la integración de la sesión del usuario con la HU04. |
 | [[HU03]] | Juan Loaiza | Se construyen las pantallas de solicitud y cambio de contraseña en Flutter y se integran con el backend. | Ninguno. | Realizar pruebas finales y crear el PR de la HU03. |
 | [[HU04]] | Diego García | Se habilita la edición del perfil en Flutter con validación en el cliente y mensaje de confirmación. Se prueba de punta a punta (front, back y BD). | Ninguno. | Reemplazar el id temporal por el usuario autenticado de la HU02 cuando esté en develop y crear el PR. |
-| [[HU06]] | Yeimy Villanueva | Se conecta el guardado de la edición con el endpoint y se prueba de punta a punta. | Ninguno. | Crear el PR de la HU06 y revisar las HU del siguiente sprint. |  -->
+| [[HU06]] | Yeimy Villanueva | Se conecta el guardado de la edición con el endpoint y se prueba de punta a punta. | Ninguno. | Crear el PR de la HU06 y revisar las HU del siguiente sprint. |  
 
 ---
 
@@ -28,7 +28,7 @@
 | [[HU02]] | Juan Loaiza | Se conecta la pantalla de login de Flutter con el endpoint, con mensajes para credenciales inválidas y cuenta bloqueada. | Ninguno. | Ajustar la navegación a la pantalla de inicio después de iniciar sesión. |
 | [[HU03]] | Juan Loaiza | Se resuelve la configuración del correo y se crea el endpoint de cambio de contraseña validando el token. | Ninguno. | Construir las pantallas de recuperación de contraseña en Flutter. |
 | [[HU04]] | Diego García | Se construye la pantalla de perfil en Flutter que consume el endpoint de consulta y muestra los datos del usuario. | Ninguno. | Habilitar el modo edición en la pantalla con validaciones y mensajes de error. |
-| [[HU06]] | Yeimy Villanueva | Se construye la pantalla de edición de mascota en Flutter, cargando los datos actuales de la publicación. | Ninguno. | Conectar el guardado al endpoint de edición y mostrar mensajes de éxito/error. |
+| [[HU06]] | Yeimy Villanueva | Se construye la pantalla de edición de mascota en Flutter, cargando los datos actuales de la publicación. | Ninguno. | Conectar el guardado al endpoint de edición y mostrar mensajes de éxito/error. |-->
 
 ---
 

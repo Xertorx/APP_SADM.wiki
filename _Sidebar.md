@@ -25,9 +25,9 @@
 * [Sprint #2](home)
     * [Backlog](Backlog-Sprint-2)
     * [daily´s](Dailys2)
-    * [Retrospectiva](Retrospective2)
+   <!-- * [Retrospectiva](Retrospective2)
     * [Review](Sprint-Review2)
-
+-->
 ---
 
 <!-- * [Backlog Sprint #2](Backlog-Sprint-2) -->

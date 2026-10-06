@@ -2,7 +2,7 @@
 
 ---
 
-### Daily 5. Fecha: 19/10/2026 - Hora: 21:00 p.m.
+<!-- ### Daily 5. Fecha: 19/10/2026 - Hora: 21:00 p.m.
 
 **Invitados :**
 
@@ -13,7 +13,7 @@
 | [[HU02]] | Juan Loaiza | Se finaliza la HU02: inicio de sesión funcionando de punta a punta y se crea el PR hacia develop. | Ninguno. | Apoyar la integración de la sesión del usuario con la HU04. |
 | [[HU03]] | Juan Loaiza | Se construyen las pantallas de solicitud y cambio de contraseña en Flutter y se integran con el backend. | Ninguno. | Realizar pruebas finales y crear el PR de la HU03. |
 | [[HU04]] | Diego García | Se habilita la edición del perfil en Flutter con validación en el cliente y mensaje de confirmación. Se prueba de punta a punta (front, back y BD). | Ninguno. | Reemplazar el id temporal por el usuario autenticado de la HU02 cuando esté en develop y crear el PR. |
-| [[HU06]] | Yeimy Villanueva | Se conecta el guardado de la edición con el endpoint y se prueba de punta a punta. | Ninguno. | Crear el PR de la HU06 y revisar las HU del siguiente sprint. |
+| [[HU06]] | Yeimy Villanueva | Se conecta el guardado de la edición con el endpoint y se prueba de punta a punta. | Ninguno. | Crear el PR de la HU06 y revisar las HU del siguiente sprint. |  -->
 
 ---
 

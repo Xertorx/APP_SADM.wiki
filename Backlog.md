@@ -4,7 +4,7 @@
 | :--------: | :----------- | :---: | :----: | :----: | :----: | :----: | :----: | :---------- |
 | [HU01](Hu01) | Registro de nuevos usuarios | 5 | X | | | | | Juan Loaiza |
 | [HU02](Hu02) | Inicio de sesión | 5 | | X | | | | Juan Loaiza |
-| [HU03](Hu03) | Recuperación de contraseña | 3 | | X | | | | Juan Loaiza |
+| [HU03](Hu03) | Recuperación de contraseña | 3 | |  | | | | Juan Loaiza |
 | [HU04](Hu04) | Consulta y edición de perfil | 3 | | X | | | | Diego Garcia |
 | [HU05](Hu05) | Publicación de mascota | 5 | X | | | | | Diego Garcia |
 | [HU06](Hu06) | Edición de mascota publicada | 3 | | X | | | | Yeimy Villanueva |

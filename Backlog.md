@@ -4,7 +4,7 @@
 | :--------: | :----------- | :---: | :----: | :----: | :----: | :----: | :----: | :---------- |
 | [HU01](Hu01) | Registro de nuevos usuarios | 5 | X | | | | | Juan Loaiza |
 | [HU02](Hu02) | Inicio de sesión | 5 | | X | | | | Juan Loaiza |
-| [HU03](Hu03) | Recuperación de contraseña | 3 | |  | | | | Juan Loaiza |
+| [HU03](Hu03) | Recuperación de contraseña | 3 | | X | | | | Juan Loaiza |
 | [HU04](Hu04) | Consulta y edición de perfil | 3 | | X | | | | Diego Garcia |
 | [HU05](Hu05) | Publicación de mascota | 5 | X | | | | | Diego Garcia |
 | [HU06](Hu06) | Edición de mascota publicada | 3 | | X | | | | Yeimy Villanueva |
@@ -12,7 +12,7 @@
 | [HU08](Hu08) | Búsqueda de mascotas por nombre | 8 | |  | | | | Yeimy Villanueva |
 | [HU09](Hu09) | Filtros de búsqueda | 8 | |  | | | | Diego Garcia |
 | [HU10](Hu10) | Búsqueda por geolocalización | 3 | | | |  | | Yeimy Villanueva |
-| [HU11](Hu11) | Detalle de mascota | 5 | |  | | | | Diego Garcia |
+| [HU11](Hu11) | Detalle de mascota | 5 | | X | | | | Diego Garcia |
 | [HU12](Hu12) | Configuración de etapas del proceso de selección | 5 | |  | | | | Juan Loaiza |
 | [HU13](Hu13) | Postulación a una mascota | 5 | X | | | | | Yeimy Villanueva |
 | [HU14](Hu14) | Formulario etapa 1 (preguntas del dador) | 5 | | |  | | | Juan Loaiza |

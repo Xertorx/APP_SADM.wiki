@@ -23,7 +23,6 @@
 | HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
 | [[HU02]] | Juan Loaiza | Se conecta la pantalla de login de Flutter con el endpoint, con mensajes para credenciales inválidas y cuenta bloqueada. | Ninguno. | Ajustar la navegación a la pantalla de inicio después de iniciar sesión y crear el PR. |
-
 | [[HU04]] | Diego García | Se construye la pantalla de perfil en Flutter en modo consulta y se habilita el modo edición de nombre, teléfono y ubicación con validaciones (correo en solo lectura). | Ninguno. | Implementar en Flutter el cambio de foto de perfil y el cambio de contraseña, y probar de punta a punta. |
 | [[HU06]] | Yeimy Villanueva | Se construye la pantalla de edición de mascota en Flutter, cargando los datos actuales de la publicación. | Ninguno. | Conectar el guardado al endpoint de edición y mostrar mensajes de éxito/error. |
 | [[HU07]] | Diego García | Se incorpora la HU07 al Sprint. Se analiza la historia y su mockup, y se revisan el módulo de mascotas (HU05) y las postulaciones (HU13), necesarias para la advertencia y la notificación a los candidatos. | Ninguno. Se depende de las postulaciones de la HU13; se coordina con Yeimy. | Crear el endpoint de eliminación de la publicación, que la retire del listado público y verifique si tiene postulaciones activas. |

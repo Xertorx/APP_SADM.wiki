@@ -1,3 +1,20 @@
+### Daily 2. Fecha: 20/10/2026 - Hora: 21:00 p.m.
+
+**Invitados:**
+
+***Asistentes - (Developers) Juan Loaiza, Diego García, Yeimy Villanueva***
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [[HU02]] | Juan Loaiza | Se ajusta la navegación de Flutter hacia la pantalla de inicio después de iniciar sesión y se gestionan los mensajes de respuesta del endpoint. | Ninguno. | Realizar pruebas de inicio de sesión con diferentes escenarios y crear el PR para revisión. |
+| [[HU03]] | Juan Loaiza | Se construyen las pantallas de solicitud y cambio de contraseña en Flutter, conectándolas con los endpoints de recuperación y validación del token. | Ninguno. | Validar el flujo completo de recuperación de contraseña, incluyendo el envío del correo y el cambio exitoso de la contraseña. |
+| [[HU04]] | Diego García | Se implementa el cambio de foto de perfil y el formulario de cambio de contraseña, complementando las funcionalidades de consulta y edición del perfil. | Ninguno. | Ejecutar pruebas de punta a punta para verificar la actualización de los datos personales, la foto de perfil y la contraseña. |
+| [[HU06]] | Yeimy Villanueva | Se conecta el formulario de edición de mascota con el endpoint correspondiente y se incorporan mensajes de éxito y error al guardar los cambios. | Ninguno. | Validar la edición de los datos de la mascota, incluyendo los campos obligatorios y la persistencia de los cambios. |
+| [[HU07]] | Diego García | Se implementa el endpoint de eliminación de publicaciones de mascotas, verificando la existencia de postulaciones activas y preparando la respuesta para informar al usuario. | Se requiere validar el comportamiento con las postulaciones de la HU13; se mantiene la coordinación con Yeimy. | Integrar la eliminación con Flutter, mostrar la advertencia cuando existan postulaciones activas y verificar que la publicación deje de aparecer en el listado público. |
+| [[HU11]] | Diego García | Se implementa el endpoint de detalle de mascota, incluyendo la información pública de la publicación, la galería de fotos y los datos permitidos del dador. | Se requiere verificar la disponibilidad de los datos de postulación de la HU13 y validar que no se exponga información de contacto del dador. | Conectar la pantalla de detalle de Flutter con el endpoint y validar la visualización de las fotos, los datos de la mascota y la información pública del dador. |
+
+
+
 ### Daily 1. Fecha: 19/10/2026 - Hora: 21:00 p.m.
 
 **Invitados :**

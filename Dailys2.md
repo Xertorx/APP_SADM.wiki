@@ -1,3 +1,17 @@
+### Daily 3. Fecha: 28/10/2026 - Hora: 21:00 p.m.
+
+**Invitados:**
+
+***Asistentes - (Developers) Juan Loaiza, Diego García, Yeimy Villanueva***
+
+| HU | Development 1 | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [[HU02]] | Juan Loaiza | Se finalizan los ajustes de navegación de Flutter después del inicio de sesión y se validan los mensajes de respuesta del endpoint para los escenarios de autenticación. | Ninguno. | Ejecutar pruebas con credenciales válidas e inválidas, verificar la navegación y crear el PR para revisión. |
+| [[HU04]] | Diego García | Se integran las funcionalidades de edición del perfil, cambio de foto y cambio de contraseña, manteniendo las validaciones de los campos y los mensajes de respuesta al usuario. | Ninguno. | Realizar pruebas integrales de actualización del perfil, validar la persistencia de los cambios y revisar el manejo de errores. |
+| [[HU06]] | Yeimy Villanueva | Se integra el formulario de edición de mascota con el endpoint y se verifica el envío de los datos modificados, junto con los mensajes de éxito y error. | Ninguno. | Probar la edición con campos obligatorios completos e incompletos y verificar que los cambios se reflejen correctamente en la publicación. |
+| [[HU07]] | Diego García | Se avanza en la integración del endpoint de eliminación de publicaciones con Flutter y en la validación de las postulaciones activas para controlar la eliminación de una mascota publicada. | Se requiere completar las pruebas de integración con la HU13 para garantizar el comportamiento esperado cuando existen postulaciones activas. | Finalizar la confirmación de eliminación, mostrar las advertencias correspondientes y comprobar que las publicaciones eliminadas no aparezcan en el listado público. |
+| [[HU11]] | Diego García | Se avanza en la conexión de la pantalla de detalle de mascota con el endpoint, contemplando la información de la publicación, la galería de fotos y los datos públicos del dador. | Se requiere validar la respuesta del endpoint y la integración con la información relacionada con la HU13. | Completar las pruebas de visualización del detalle, verificar la carga de las fotografías y asegurar que no se expongan datos de contacto del dador. |
+
 ### Daily 2. Fecha: 20/10/2026 - Hora: 21:00 p.m.
 
 **Invitados:**

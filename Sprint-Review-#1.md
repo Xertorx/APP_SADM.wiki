@@ -4,203 +4,273 @@
 
 | Campo | Detalle |
 |--|--|
-| Fecha | 2 de Octubre de 2026 |
-| Hora | 1:30 PM |
-| Participantes | Developers: Juan Loaiza, Diego Garcia, Yeimy Villanueva |
+| Fecha | 28 de octubre de 2026 |
+| Hora | 9:00 PM |
+| Participantes | Developers: Juan Loaiza, Diego García, Yeimy Villanueva |
 
 ## Objetivo del Sprint
 
- El objetivo del Sprint fue iniciar el desarrollo funcional de PetMatch mediante la implementación de historias de usuario relacionadas con la publicación de mascotas y el proceso inicial de postulación para adopción.
+El objetivo del Sprint fue avanzar en el desarrollo funcional de PetMatch mediante la implementación e integración de historias de usuario relacionadas con la autenticación, la gestión del perfil del usuario, la edición y eliminación de publicaciones de mascotas y la visualización de los detalles de las mascotas disponibles para adopción.
 
-Durante el Sprint se trabajó principalmente en los requerimientos funcionales **RQ-05** y **RQ-13**, desarrollando la comunicación entre el frontend realizado en Flutter, el backend desarrollado con Quarkus y la base de datos PostgreSQL.
+Durante el Sprint se trabajó en la comunicación entre el frontend desarrollado en Flutter, el backend implementado con Quarkus y la base de datos PostgreSQL, priorizando la construcción de endpoints REST, las validaciones, las reglas de negocio y el consumo de servicios desde la aplicación móvil.
 
-También se realizaron configuraciones iniciales del entorno de desarrollo, implementación de endpoints, validaciones, reglas de negocio y pruebas de integración entre los diferentes componentes del sistema.
+También se realizaron pruebas de integración, ajustes en los mensajes de respuesta, validaciones de formularios y actividades de coordinación entre los integrantes para resolver dependencias entre las historias de usuario.
 
-## Historias de Usuario Entregadas
+## Historias de Usuario Trabajadas
 
-| Código | Nombre de la Historia | Estado | Responsable |
+| Código | Nombre de la Historia | Estado según los Daily's | Responsable |
 |--|--|--|--|
-| [HU01](Hu01) | Registrar mascota | Completada | Juan Loaiza |
-| [HU05](Hu05) | Publicar mascota para adopción | Completada | Diego Garcia |
-| [HU13](Hu13) | Postularse para adoptar una mascota | Completada | Yeimy Villanueva |
+| [[HU02]](Hu02) | Iniciar sesión | En validación | Juan Loaiza |
+| [[HU04]](Hu04) | Consultar y editar perfil | En validación | Diego García |
+| [[HU06]](Hu06) | Editar publicación de mascota | En validación | Yeimy Villanueva |
+| [[HU07]](Hu07) | Eliminar publicación de mascota | En desarrollo e integración | Diego García |
+| [[HU11]](Hu11) | Consultar detalle de mascota | En desarrollo e integración | Diego García |
+
+> **Nota:** Los Daily's registran avances en la implementación de estas historias, pero algunas actividades de integración y pruebas todavía estaban pendientes al 28 de octubre de 2026. Por lo tanto, no se consideran automáticamente completadas todas las historias por el hecho de contar con avances técnicos.
 
 ## Requerimientos Funcionales Relacionados
 
-Las historias desarrolladas durante el Sprint se encuentran relacionadas principalmente con los siguientes requerimientos funcionales:
+Las historias trabajadas durante el Sprint se relacionan con los siguientes requerimientos funcionales:
 
 | Requerimiento | Descripción | Historia relacionada | Estado |
 |--|--|--|--|
-| RQ-05 | Permitir a los dadores publicar mascotas disponibles para adopción mediante un formulario con la información de la mascota y sus fotografías. | HU05 | En desarrollo / criterios implementados |
-| RQ-13 | Permitir a los adoptantes postularse a una mascota disponible, registrando la postulación y ubicando al candidato en la primera etapa del proceso de selección. | HU13 | Completado |
+| RQ-02 | Permitir el inicio de sesión de los usuarios registrados mediante la validación de sus credenciales. | HU02 | En validación |
+| RQ-04 | Permitir la consulta y actualización de la información del perfil del usuario, incluyendo la fotografía y la contraseña. | HU04 | En validación |
+| RQ-06 | Permitir la modificación de los datos de una mascota publicada para adopción. | HU06 | En validación |
+| RQ-07 | Permitir eliminar una publicación de mascota, considerando las postulaciones activas asociadas. | HU07 | En desarrollo e integración |
+| RQ-11 | Permitir consultar el detalle de una mascota, incluyendo sus fotografías y la información pública del dador. | HU11 | En desarrollo e integración |
 
-> **Nota:** Los demás requerimientos funcionales de PetMatch hacen parte del alcance general del sistema y serán desarrollados progresivamente en los siguientes Sprints.
+> **Nota:** Los códigos y descripciones de los requerimientos deben contrastarse con la matriz oficial de requisitos de PetMatch. Se presentan de acuerdo con la funcionalidad de las historias descritas en los Daily's.
 
 ## Funcionalidades Implementadas
 
-### HU01 - Registrar mascota
+### HU02 - Iniciar sesión
 
-* Desarrollo del endpoint para el registro de mascotas utilizando Quarkus.
-* Implementación de reglas de negocio para evitar el ingreso de datos incorrectos.
-* Implementación de validaciones en el backend.
-* Conexión del backend con PostgreSQL.
-* Configuración de variables de entorno para la conexión con la base de datos.
-* Exposición del endpoint para ser consumido desde Flutter.
-* Ajuste de mensajes de error para diferentes respuestas del endpoint.
-* Integración del endpoint con el frontend.
+Se trabajó en la integración del proceso de autenticación entre Flutter y el backend desarrollado con Quarkus.
 
-### HU05 - Publicar mascota para adopción
+Se realizaron las siguientes actividades:
 
-De acuerdo con el **RQ-05**, se desarrolló el formulario para que el dador pueda registrar una mascota disponible para adopción.
+- Conexión de la pantalla de inicio de sesión de Flutter con el endpoint correspondiente.
+- Gestión de mensajes para credenciales inválidas y cuentas bloqueadas.
+- Ajustes en la navegación hacia la pantalla de inicio después de iniciar sesión.
+- Validación de los mensajes de respuesta del endpoint.
+- Preparación de pruebas para diferentes escenarios de autenticación.
+- Planificación de la creación del Pull Request para revisión del código.
 
-Se implementaron los siguientes campos:
+**Pendiente de validación:**
 
-* Nombre.
-* Especie.
-* Raza.
-* Edad.
-* Tamaño.
-* Sexo.
-* Temperamento.
-* Historial de salud.
-* Ubicación.
+- Ejecutar pruebas con credenciales válidas e inválidas.
+- Verificar la navegación después de la autenticación.
+- Comprobar el manejo de las respuestas y los errores del backend.
+- Completar la revisión del código mediante el Pull Request.
 
-Además:
+### HU04 - Consultar y editar perfil
 
-* Los campos fueron definidos como obligatorios.
-* Se implementaron validaciones del lado de Flutter.
-* Se agregaron mensajes de error cuando un campo obligatorio queda vacío.
-* Se conectó el formulario de Flutter con el endpoint `POST /mascotas` de Quarkus.
-* La información se envía al backend en formato JSON.
-* Los datos son almacenados en PostgreSQL.
-* Se inició la implementación del criterio relacionado con la carga de fotografías de la mascota.
+Se avanzó en el desarrollo de la pantalla de perfil del usuario y en la integración de sus funcionalidades de actualización.
 
-### HU13 - Postularse a una mascota
+Se realizaron las siguientes actividades:
 
-De acuerdo con el **RQ-13**, se desarrolló el flujo inicial para que un adoptante pueda postularse a una mascota disponible.
+- Construcción de la pantalla de perfil en Flutter.
+- Implementación de la consulta de los datos del usuario.
+- Habilitación de la edición del nombre, teléfono y ubicación.
+- Mantenimiento del correo electrónico en modo de solo lectura.
+- Implementación del cambio de fotografía de perfil.
+- Implementación del formulario de cambio de contraseña.
+- Incorporación de validaciones de campos.
+- Gestión de mensajes de respuesta para informar al usuario sobre las operaciones.
 
-Se implementaron:
+**Pendiente de validación:**
 
-* Endpoint para registrar la postulación.
-* Validación de disponibilidad de la mascota.
-* Control para evitar postulaciones duplicadas.
-* Registro del estado inicial de la postulación.
-* Asignación de la etapa inicial como **"Etapa 1 en curso"**.
-* Asignación de puntaje inicial de **0**.
-* Desarrollo de la vista de detalle en Flutter.
-* Implementación del modal de confirmación.
-* Consumo del endpoint desde Flutter.
-* Manejo de mensajes de éxito y error.
+- Realizar pruebas integrales de actualización del perfil.
+- Verificar la persistencia de los cambios.
+- Comprobar el funcionamiento del cambio de fotografía y contraseña.
+- Validar el manejo de errores durante las actualizaciones.
+
+### HU06 - Editar publicación de mascota
+
+Se desarrolló la pantalla de edición de una mascota y se avanzó en su conexión con el endpoint correspondiente.
+
+Se realizaron las siguientes actividades:
+
+- Construcción de la pantalla de edición en Flutter.
+- Carga de los datos actuales de la publicación.
+- Integración del formulario con el endpoint de edición.
+- Envío de los datos modificados al backend.
+- Incorporación de mensajes de éxito y error al guardar los cambios.
+- Implementación de validaciones para los campos del formulario.
+
+**Pendiente de validación:**
+
+- Probar la edición con los campos obligatorios completos e incompletos.
+- Verificar la persistencia de los datos modificados.
+- Comprobar que los cambios se reflejen correctamente en la publicación.
+- Validar las respuestas del endpoint ante operaciones exitosas y fallidas.
+
+### HU07 - Eliminar publicación de mascota
+
+Se incorporó la historia al Sprint y se avanzó en el desarrollo del endpoint de eliminación y su integración con Flutter.
+
+Se realizaron las siguientes actividades:
+
+- Análisis de la historia de usuario y su mockup.
+- Revisión de las funcionalidades del módulo de mascotas y de postulaciones.
+- Implementación del endpoint para eliminar publicaciones.
+- Validación de la existencia de postulaciones activas.
+- Preparación de la respuesta del backend para informar al usuario sobre el resultado de la operación.
+- Avance en la integración del endpoint con Flutter.
+
+**Pendiente de validación:**
+
+- Completar las pruebas de integración con la HU13.
+- Verificar el comportamiento de la eliminación cuando existen postulaciones activas.
+- Finalizar la confirmación de eliminación.
+- Mostrar las advertencias correspondientes al usuario.
+- Comprobar que las publicaciones eliminadas no aparezcan en el listado público.
+
+### HU11 - Consultar detalle de mascota
+
+Se avanzó en la implementación del endpoint de detalle de mascota y en la preparación de su integración con Flutter.
+
+Se realizaron las siguientes actividades:
+
+- Análisis de la historia de usuario y su mockup.
+- Revisión de la información disponible en el módulo de mascotas.
+- Implementación del endpoint para consultar el detalle de una publicación.
+- Inclusión de la información pública de la mascota.
+- Integración de la galería de fotografías.
+- Inclusión de los datos públicos permitidos del dador.
+- Avance en la conexión de la pantalla de detalle con el endpoint.
+
+**Pendiente de validación:**
+
+- Completar las pruebas de visualización del detalle.
+- Verificar la carga correcta de las fotografías.
+- Comprobar la consistencia de los datos de la mascota.
+- Validar la integración con la información relacionada con la HU13.
+- Garantizar que no se expongan datos de contacto del dador.
 
 ## Resumen de Avances Técnicos
 
 ### Backend
 
-* Configuración y desarrollo del backend utilizando **Quarkus**.
-* Creación de endpoints REST para las historias desarrolladas.
-* Implementación de validaciones y reglas de negocio.
-* Conexión con la base de datos **PostgreSQL**.
-* Configuración de variables de entorno.
-* Implementación de mensajes de error para diferentes situaciones.
-* Validación de disponibilidad de mascotas.
-* Control de postulaciones duplicadas.
-* Manejo del estado inicial de las postulaciones.
+- Desarrollo e integración de endpoints REST utilizando Quarkus.
+- Implementación de funcionalidades relacionadas con autenticación, perfil y publicaciones de mascotas.
+- Gestión de respuestas y mensajes de error de los endpoints.
+- Implementación de reglas de negocio para las operaciones de edición y eliminación.
+- Validación de las dependencias entre las publicaciones de mascotas y las postulaciones.
+- Preparación de respuestas para la consulta de detalles de las mascotas.
+- Revisión de la información que debe exponerse en los endpoints públicos.
 
 ### Frontend
 
-* Desarrollo del frontend utilizando **Flutter**.
-* Creación del formulario para publicar mascotas.
-* Implementación de validaciones de campos obligatorios.
-* Implementación de mensajes de error.
-* Integración de formularios con los endpoints de Quarkus.
-* Desarrollo de la vista de detalle de mascota.
-* Implementación del modal de confirmación para realizar una postulación.
-* Manejo de respuestas exitosas y errores provenientes del backend.
+- Desarrollo de pantallas utilizando Flutter.
+- Integración de la pantalla de inicio de sesión con el backend.
+- Ajustes de navegación después de la autenticación.
+- Implementación de la consulta y edición del perfil.
+- Desarrollo de las funcionalidades de cambio de fotografía y contraseña.
+- Construcción del formulario de edición de mascotas.
+- Integración de la funcionalidad de eliminación de publicaciones.
+- Avance en la pantalla de detalle de mascota.
+- Incorporación de mensajes de éxito, error y validaciones de formularios.
 
 ### Base de Datos
 
-* Configuración de PostgreSQL.
-* Conexión del backend de Quarkus con la base de datos.
-* Almacenamiento de la información de las mascotas.
-* Configuración de variables de entorno para la conexión.
-* Solución de problemas de conexión presentados durante el desarrollo.
+- Utilización de PostgreSQL como sistema de gestión de base de datos.
+- Consumo de información persistida mediante los servicios del backend.
+- Validación de la persistencia de los cambios realizados en las publicaciones y los perfiles.
+- Revisión de las relaciones entre las publicaciones de mascotas y las postulaciones.
+- Verificación de la consistencia de los datos consultados y modificados.
 
 ### Control de Versiones
 
-* Creación y utilización de ramas para el desarrollo de las historias.
-* Organización de los cambios mediante commits.
-* Realización de Pull Requests.
-* Revisión e integración de los cambios desarrollados.
+- Utilización de ramas para organizar el desarrollo de las historias de usuario.
+- Organización de los cambios mediante commits.
+- Preparación y realización de Pull Requests para revisión del código.
+- Coordinación de cambios entre los integrantes del equipo.
+- Seguimiento de las modificaciones necesarias para integrar los diferentes componentes.
 
 ## Bloqueantes Presentados
 
-Durante el Sprint se presentaron algunos inconvenientes técnicos:
+Durante el Sprint se identificaron los siguientes aspectos que requerían atención:
 
-* Problemas iniciales al crear el proyecto Quarkus debido a una incompatibilidad de la dependencia Mockito con el JDK.
-* Problemas de conexión con PostgreSQL durante el desarrollo de algunas historias.
-* Configuraciones iniciales del entorno local para trabajar con Quarkus y Flutter.
-* Ajustes necesarios en los mensajes de error de los endpoints.
-* Ajustes en las validaciones de los formularios y criterios de aceptación.
+- Dependencia de la HU07 respecto a la HU13 para validar el comportamiento de la eliminación cuando existen postulaciones activas.
+- Necesidad de verificar la respuesta del endpoint y la integración con la información relacionada con la HU13 en la HU11.
+- Necesidad de completar las pruebas de integración entre Flutter y Quarkus.
+- Validación pendiente de la persistencia de los cambios realizados en el perfil y en las publicaciones de mascotas.
+- Necesidad de comprobar que las fotografías se carguen correctamente en la pantalla de detalle.
+- Validación de que la información de contacto del dador no se exponga en las consultas públicas.
 
-Los bloqueantes fueron abordados mediante investigación y trabajo colaborativo entre los integrantes del equipo.
+Estos aspectos se identificaron durante los Daily's y se establecieron actividades para continuar con las pruebas y la integración de las funcionalidades.
+
+## Seguimiento del Sprint
+
+Durante los Daily's del 19, 20 y 28 de octubre de 2026, el equipo realizó seguimiento a los avances y a las actividades pendientes de cada historia de usuario.
+
+| Fecha | Principales avances |
+|--|--|
+| 19/10/2026 | Construcción de las pantallas de perfil y edición de mascota. Análisis e incorporación de las HU07 y HU11 al Sprint. |
+| 20/10/2026 | Avance en los endpoints de eliminación y detalle de mascota. Implementación de funcionalidades de actualización del perfil e integración del formulario de edición. |
+| 28/10/2026 | Ajustes de navegación de autenticación, integración de funcionalidades del perfil y edición de mascota, y avance en las pruebas de integración de las HU07 y HU11. |
 
 ## Cumplimiento del Sprint
 
 | Métrica | Resultado |
 |--|--|
-| Historias planificadas | 3 |
-| Historias completadas | 3 |
-| HU01 | Completada |
-| HU05 | Completada |
-| HU13 | Completada |
-| Porcentaje de cumplimiento de historias | 100% |
+| Historias de usuario trabajadas | 5 |
+| HU02 - Iniciar sesión | En validación |
+| HU04 - Consultar y editar perfil | En validación |
+| HU06 - Editar publicación de mascota | En validación |
+| HU07 - Eliminar publicación de mascota | En desarrollo e integración |
+| HU11 - Consultar detalle de mascota | En desarrollo e integración |
+| Historias con actividades de integración pendientes | 2 |
+
+> **Nota:** No se establece un porcentaje definitivo de cumplimiento porque los Daily's muestran avances y actividades pendientes, pero no confirman el cierre formal de las historias de usuario ni su aceptación por parte del Product Owner.
 
 ### Alcance funcional del Sprint
 
 | Elemento | Estado |
 |--|--|
-| RQ-05 - Publicación de mascotas | Implementado parcialmente según los criterios trabajados en el Sprint |
-| RQ-13 - Postulación a mascota | Implementado |
-| RQ-01 a RQ-04 | Pendientes para futuros Sprints |
-| RQ-06 a RQ-12 | Pendientes para futuros Sprints |
-| RQ-14 a RQ-30 | Pendientes para futuros Sprints |
+| HU02 - Autenticación | Implementación e integración con pruebas pendientes |
+| HU04 - Gestión del perfil | Implementación e integración con pruebas pendientes |
+| HU06 - Edición de mascotas | Implementación e integración con pruebas pendientes |
+| HU07 - Eliminación de publicaciones | Pendiente completar las pruebas relacionadas con la HU13 |
+| HU11 - Detalle de mascota | Pendiente completar las pruebas de integración y visualización |
+| Integración Flutter - Quarkus | En proceso de validación |
+| Validación de persistencia en PostgreSQL | Requiere verificación mediante pruebas integrales |
+| Revisión de código mediante Pull Requests | Según el estado de cada historia |
 
 ## Principales Logros del Sprint
 
-* Se configuró el entorno de desarrollo para trabajar con Quarkus y Flutter.
-* Se desarrollaron endpoints REST para las funcionalidades trabajadas.
-* Se logró conectar Flutter con los servicios de Quarkus.
-* Se estableció la conexión entre Quarkus y PostgreSQL.
-* Se implementaron validaciones tanto en frontend como en backend.
-* Se implementaron reglas de negocio para controlar el registro y las postulaciones.
-* Se desarrolló el formulario de publicación de mascotas.
-* Se desarrolló el flujo inicial de postulación a una mascota.
-* Se implementó el control de postulaciones duplicadas.
-* Se implementó el estado inicial de la postulación como "Etapa 1 en curso".
-* Se realizaron pruebas de integración entre frontend, backend y base de datos.
-* Se utilizaron ramas y Pull Requests para organizar el código.
-* Se trabajó colaborativamente para solucionar los bloqueantes técnicos encontrados durante el Sprint.
+- Se avanzó en la integración entre Flutter y Quarkus.
+- Se ajustó el flujo de navegación después del inicio de sesión.
+- Se implementaron funcionalidades de consulta y edición del perfil.
+- Se avanzó en el cambio de fotografía de perfil y contraseña.
+- Se construyó e integró el formulario de edición de mascotas.
+- Se desarrolló el endpoint de eliminación de publicaciones.
+- Se incorporaron validaciones relacionadas con las postulaciones activas.
+- Se desarrolló el endpoint para consultar el detalle de una mascota.
+- Se avanzó en la integración de la galería de fotografías y los datos públicos del dador.
+- Se identificaron las dependencias entre las HU07, HU11 y HU13.
+- Se realizaron reuniones de seguimiento para identificar avances, bloqueantes y actividades pendientes.
+- Se mantuvo la coordinación entre los integrantes para facilitar la integración de los componentes.
+- Se definieron pruebas pendientes para verificar la funcionalidad y consistencia de las historias desarrolladas.
 
+## Conclusiones del Sprint Review
+
+Durante el Sprint se avanzó en funcionalidades importantes para PetMatch, principalmente en la autenticación de usuarios, la gestión del perfil, la edición de publicaciones y la consulta y eliminación de mascotas.
+
+El trabajo permitió continuar la integración entre el frontend desarrollado en Flutter y el backend implementado con Quarkus, así como identificar dependencias funcionales que requieren coordinación entre las historias de usuario.
+
+Al finalizar el seguimiento del 28 de octubre de 2026, las HU07 y HU11 todavía requerían pruebas de integración relacionadas con la HU13. Además, era necesario completar las pruebas funcionales de las demás historias antes de confirmar su aceptación definitiva.
+
+Como siguiente paso, el equipo debe finalizar las pruebas pendientes, verificar la persistencia de los datos, revisar el comportamiento de los endpoints y completar los Pull Requests correspondientes. Esto permitirá determinar cuáles historias cumplen todos sus criterios de aceptación y pueden considerarse terminadas.
 ## Demostración
 
 | Historia de Usuario| Desarrollador|Desmostracion| 
 |--|--|--| 
-| HU001 | Juan Manuel Loaiza Perez| https://github.com/user-attachments/assets/ea4c811b-b2c2-4351-8dff-242235075b86| 
-| HU05 | Diego Garcia | https://github.com/user-attachments/assets/37be07d3-a258-40ca-97de-a5bd06ff0c7b |
-| HU13 | Yeimy Villanueva Parra| https://github.com/user-attachments/assets/d412861f-5625-41e9-916f-1eed4f48d5e4 |
+| HU001 | Juan Manuel Loaiza Perez| | 
+| HU05 | Diego Garcia |  |
+| HU13 | Yeimy Villanueva Parra| |
 
 
 
-
-
-## Acciones para el Próximo Sprint
-
-* Continuar con las funcionalidades pendientes relacionadas con la publicación de mascotas.
-* Completar la carga de fotografías de las mascotas, estableciendo los formatos y tamaños permitidos.
-* Continuar con las funcionalidades relacionadas con el proceso de selección de candidatos.
-* Revisar y desarrollar los criterios correspondientes a las siguientes etapas del proceso de adopción.
-* Continuar fortaleciendo las validaciones del frontend y backend.
-* Realizar pruebas de integración desde las primeras etapas del desarrollo.
-* Mantener una estrategia organizada de ramas, commits y Pull Requests.
-* Revisar previamente las dependencias y versiones utilizadas en el proyecto para evitar problemas de compatibilidad.
-* Mantener una comunicación constante entre los integrantes del equipo.
-* Establecer horarios definidos para los Daily's y registrar oportunamente los avances, bloqueantes y próximas actividades.

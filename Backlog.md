@@ -8,7 +8,7 @@
 | [HU04](Hu04) | Consulta y edición de perfil | 3 | | X | | | | Diego Garcia |
 | [HU05](Hu05) | Publicación de mascota | 5 | X | | | | | Diego Garcia |
 | [HU06](Hu06) | Edición de mascota publicada | 3 | | X | | | | Yeimy Villanueva |
-| [HU07](Hu07) | Eliminación de publicación de mascota | 3 | | |  | | | Diego Garcia |
+| [HU07](Hu07) | Eliminación de publicación de mascota | 3 | | X |  | | | Diego Garcia |
 | [HU08](Hu08) | Búsqueda de mascotas por nombre | 8 | |  | | | | Yeimy Villanueva |
 | [HU09](Hu09) | Filtros de búsqueda | 8 | |  | | | | Diego Garcia |
 | [HU10](Hu10) | Búsqueda por geolocalización | 3 | | | |  | | Yeimy Villanueva |

@@ -1,4 +1,4 @@
-# Retrospective Sprint 1
+# Retrospective Sprint 2
 
 | ¿Qué hicimos bien? | ¿Qué hicimos mal? | ¿Qué aprendimos? | ¿Qué deberíamos cambiar? |
 |--|--|--|--|

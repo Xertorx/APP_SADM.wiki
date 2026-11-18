@@ -23,7 +23,9 @@ También se aplicaron las mejoras acordadas en la retrospectiva del Sprint 1: ho
 | [[HU02]] | Inicio de sesión | Completada | Juan Loaiza |
 | [[HU03]] | Recuperación de contraseña | Completada | Juan Loaiza |
 | [[HU04]] | Consulta y edición de perfil | Completada | Diego García |
-| [[HU06]] | Edición de mascota publicada | Completada | Yeimy Villanueva |
+| [[HU06]] | Edición de mascota publicada | Completada | Juan Loaiza (asignada a Yeimy) |
+| [[HU07]] | Eliminación de publicación de mascota | Completada | Diego García |
+| [[HU11]] | Detalle de mascota | Completada | Diego García |
 
 ## Requerimientos Funcionales Relacionados
 
@@ -91,6 +93,26 @@ Se implementaron:
 - Pantalla de edición en Flutter que carga los datos actuales de la mascota.
 - Manejo de mensajes de éxito y error.
 
+### HU07 - Eliminación de publicación de mascota
+
+De acuerdo con el **RQ-07**, se desarrolló la eliminación de una publicación por parte de su dador.
+
+Se implementaron:
+
+- Borrado lógico: la mascota pasa a estado ELIMINADA y deja de aparecer en listados y detalle.
+- Cancelación automática de las postulaciones activas de la mascota.
+- Diálogo de confirmación en Flutter con la advertencia de postulaciones activas.
+
+### HU11 - Detalle de mascota
+
+De acuerdo con el **RQ-11**, se desarrolló la ficha de detalle de una mascota.
+
+Se implementaron:
+
+- Galería de fotos servidas como imagen desde el backend.
+- Perfil público del dador (nombre, foto y fecha de registro, sin datos de contacto).
+- Botón de acción según el caso: postularse, ya postulado, no disponible o dueño de la publicación.
+
 ## Resumen de Avances Técnicos
 
 ### Backend
@@ -138,14 +160,16 @@ Los bloqueantes fueron abordados mediante investigación, soluciones temporales 
 
 | Métrica | Resultado |
 |---|---|
-| Historias planificadas | 4 |
-| Historias completadas | 4 |
+| Historias planificadas | 6 |
+| Historias completadas | 6 |
 | HU02 | Completada |
 | HU03 | Completada |
 | HU04 | Completada |
 | HU06 | Completada |
-| Puntos de historia (PHU) planificados | 26 |
-| Puntos de historia (PHU) completados | 26 |
+| HU07 | Completada |
+| HU11 | Completada |
+| Puntos de historia (PHU) planificados | 38 |
+| Puntos de historia (PHU) completados | 38 |
 | Porcentaje de cumplimiento de historias | 100% |
 
 ### Alcance funcional del Sprint
@@ -158,8 +182,10 @@ Los bloqueantes fueron abordados mediante investigación, soluciones temporales 
 | RQ-04 - Consulta y edición de perfil | Implementado |
 | RQ-05 - Publicación de mascotas | Implementado (incluye la carga de fotografías) |
 | RQ-06 - Edición de mascota publicada | Implementado |
+| RQ-07 - Eliminación de publicación | Implementado |
+| RQ-11 - Detalle de mascota | Implementado |
 | RQ-13 - Postulación a mascota | Implementado (Sprint 1) |
-| RQ-07 a RQ-12 | Pendientes para futuros Sprints |
+| RQ-08 a RQ-10 y RQ-12 | Pendientes para futuros Sprints |
 | RQ-14 a RQ-30 | Pendientes para futuros Sprints |
 
 ## Principales Logros del Sprint

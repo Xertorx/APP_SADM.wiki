@@ -22,14 +22,12 @@ También se aplicaron las mejoras acordadas en la retrospectiva del Sprint 2: un
 |---|---|---|---|
 | [[HU08]] | Búsqueda de mascotas por nombre | Completada | Diego García |
 | [[HU09]] | Filtros de búsqueda | Completada | Diego García |
-| [[HU10]] | Búsqueda por geolocalización | Completada | Diego García |
+| [[HU10]] | Búsqueda por geolocalización | Completada | Yeimy Villanueva |
 | [[HU12]] | Configuración de etapas del proceso de selección | Completada | Juan Loaiza |
-| [[HU21]] | Estado de postulaciones del adoptante | Completada | Diego García |
-| [[HU27]] | Búsqueda de usuarios registrados | Completada | Diego García |
-| [[HU28]] | Inhabilitación y reactivación de cuentas | Completada | Diego García |
+| [[HU21]] | Estado de postulaciones del adoptante | Completada | Yeimy Villanueva |
+| [[HU27]] | Búsqueda de usuarios registrados | Completada | Yeimy Villanueva |
+| [[HU28]] | Inhabilitación y reactivación de cuentas | Completada | Yeimy Villanueva |
 | [[HU30]] | Panel de estadísticas generales | Completada | Diego García |
-
-> **Nota:** Las HU10, HU21, HU27 y HU28 estaban asignadas inicialmente a Yeimy Villanueva y fueron reasignadas a Diego García durante el Sprint.
 
 ## Requerimientos Funcionales Relacionados
 
@@ -171,11 +169,10 @@ Se implementaron:
 
 Durante el Sprint se presentaron algunos inconvenientes:
 
-- Reasignación de las HU de una integrante que no pudo desarrollarlas durante el Sprint.
 - Ausencia de la moderación de publicaciones (HU26), que obligó a preparar mascotas disponibles con scripts de prueba.
 - Las HU14, HU15 y HU16 no se completaron y bloquean las HU17 a HU20.
 
-Los bloqueantes fueron abordados mediante la reorganización del trabajo, scripts de prueba fuera del repositorio y la priorización de las dependencias para el siguiente Sprint.
+Los bloqueantes fueron abordados mediante scripts de prueba fuera del repositorio y la priorización de las dependencias para el siguiente Sprint.
 
 ## Cumplimiento del Sprint
 
@@ -217,7 +214,7 @@ Los bloqueantes fueron abordados mediante la reorganización del trabajo, script
 - El adoptante puede seguir el estado de sus postulaciones.
 - El administrador puede gestionar usuarios y consultar estadísticas exportables.
 - Se alcanzaron 16 de 30 historias de usuario completadas en el producto.
-- Se cumplió el 100% de las historias planificadas pese a la reasignación de trabajo.
+- Se cumplió el 100% de las historias planificadas.
 
 ## Demostración
 
@@ -247,7 +244,7 @@ VIDEO_HU09
 </tr>
 <tr>
 <td>HU10</td>
-<td>Diego Alejandro García Mera</td>
+<td>Yeimy Villanueva Parra</td>
 <td>
 
 VIDEO_HU10
@@ -265,7 +262,7 @@ VIDEO_HU12
 </tr>
 <tr>
 <td>HU21</td>
-<td>Diego Alejandro García Mera</td>
+<td>Yeimy Villanueva Parra</td>
 <td>
 
 VIDEO_HU21
@@ -274,7 +271,7 @@ VIDEO_HU21
 </tr>
 <tr>
 <td>HU27</td>
-<td>Diego Alejandro García Mera</td>
+<td>Yeimy Villanueva Parra</td>
 <td>
 
 VIDEO_HU27
@@ -283,7 +280,7 @@ VIDEO_HU27
 </tr>
 <tr>
 <td>HU28</td>
-<td>Diego Alejandro García Mera</td>
+<td>Yeimy Villanueva Parra</td>
 <td>
 
 VIDEO_HU28

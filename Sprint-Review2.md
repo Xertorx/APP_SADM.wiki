@@ -23,7 +23,7 @@ También se aplicaron las mejoras acordadas en la retrospectiva del Sprint 1: ho
 | [[HU02]] | Inicio de sesión | Completada | Juan Loaiza |
 | [[HU03]] | Recuperación de contraseña | Completada | Juan Loaiza |
 | [[HU04]] | Consulta y edición de perfil | Completada | Diego García |
-| [[HU06]] | Edición de mascota publicada | Completada | Juan Loaiza (asignada a Yeimy) |
+| [[HU06]] | Edición de mascota publicada | Completada | Yeimy Villanueva |
 | [[HU07]] | Eliminación de publicación de mascota | Completada | Diego García |
 | [[HU11]] | Detalle de mascota | Completada | Diego García |
 

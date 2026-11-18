@@ -10,7 +10,7 @@
 | [HU20](Hu20) | Notificación al candidato ganador | 10 | Diego Garcia |
 | [HU22](Hu22) | Reportes de seguimiento post-adopción | 8 | Juan Loaiza |
 | [HU23](Hu23) | Consulta de reportes de seguimiento (dador) | 8 | Juan Loaiza |
-| [HU24](Hu24) | Alerta de bienestar en riesgo | 8 | Diego Garcia |
+| [HU24](Hu24) | Alerta de bienestar en riesgo | 8 | Yeimy Villanueva |
 | [HU25](Hu25) | Verificación de cuentas de dadores | 5 | Juan Loaiza |
 | [HU26](Hu26) | Moderación de publicaciones de mascotas | 5 | Juan Loaiza |
 | [HU29](Hu29) | Gestión de reportes de mal uso y alertas de bienestar | 10 | Diego Garcia |
